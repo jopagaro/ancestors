@@ -1,0 +1,7 @@
+# Only the public website is published. Research notes, agent files and backups stay local.
+/*
+!/site/
+!/README.md
+!/.github/
+!/.gitignore
+.DS_Store
