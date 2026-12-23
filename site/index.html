@@ -147,6 +147,16 @@ section{padding:84px 0}
 .sib{padding:8px 0;border-top:1px dashed var(--line);font-size:14.5px}
 .sib b{font-weight:600}
 .sib span{color:var(--ink2);font-size:13.5px}
+.brintro{color:var(--ink2);font-size:13.5px;margin:0 0 8px}
+.pbr{border-top:1px dashed var(--line);padding:8px 0;font-size:14px}
+.pbr summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
+.pbr summary::-webkit-details-marker{display:none}
+.pbr summary b{font-weight:600}
+.pbr summary i{color:var(--muted);font-style:normal;font-size:13px}
+.pbr .plink{flex-basis:100%;color:var(--ink2);font-size:13px}
+.pbr p{margin:6px 0;color:var(--ink2);font-size:13.5px}
+.pbr .pplace{color:var(--muted);font-size:12.5px}
+.pbr .rchip{margin:2px 4px 2px 0}
 .srcl{display:flex;flex-direction:column;gap:6px}
 .srcl button{all:unset;cursor:pointer;display:flex;gap:12px;align-items:baseline;padding:8px 12px;border-radius:10px;background:var(--paper);font-size:14px;transition:.15s}
 .srcl button:hover{background:var(--paper2)}
@@ -813,6 +823,7 @@ function panel(n){
     ${HL[n]?`<h4>What the records say they did</h4><div class="ditem"><span class="dd"></span><span>${esc(HL[n])}</span></div>`:""}
     ${R.details[n]?`<h4>Details from the records</h4>${detailsHTML(R.details[n])}`:""}
     ${p.siblings&&p.siblings.length?`<h4>Brothers and sisters</h4>${p.siblings.map(s=>`<div class="sib"><b>${esc(s.name)}</b>${s.years?` · ${esc(s.years)}`:""}${s.note?`<br><span>${esc(s.note)}</span>`:""}</div>`).join("")}`:""}
+    ${p.branches&&p.branches.length?`<h4>Possible branches</h4><p class="brintro">Roche families on record around Croom and Adare, and how each could connect to this line. None of these links is proven yet.</p>${p.branches.map(x=>`<details class="pbr"><summary><span class="pill grade ${x.grade}">${GRADE[x.grade]||x.grade}</span><b>${esc(x.name)}</b>${x.years?` <i>${esc(x.years)}</i>`:""}${x.link?`<span class="plink">${esc(x.link)}</span>`:""}</summary>${x.place?`<p class="pplace">${esc(x.place)}</p>`:""}${x.note?`<p>${esc(x.note)}</p>`:""}${(x.src||[]).filter(k=>S[k]).map(k=>`<button class="rchip" data-src="${k}">${esc(S[k].year)} · ${esc(S[k].kind)}</button>`).join("")}</details>`).join("")}`:""}
     <h4>Family</h4>
     <div class="famnav">${personBtn(2*n,"Father")}${personBtn(2*n+1,"Mother")}${n>1?`<div class="child">${personBtn(n>>1,"Their child, in your line")}</div>`:""}</div>
     <div class="pact">${P[n]&&hasAnc(n)?`<button class="btn dark" data-center="${n}">Fan of their ancestors</button>`:""}${P[n]?`<button class="btn" data-intree="${n}">Find in the whole tree</button>`:""}</div>

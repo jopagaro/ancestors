@@ -46,7 +46,7 @@ function organizeProfile(n){
     if(child.matches('.story'))started=true;
     if(!started)continue;
     if(child.matches('h4')){
-      which=/^(Brothers|Family)/.test(child.textContent)?1:/^(Records|Leads)/.test(child.textContent)?2:0;
+      which=/^(Brothers|Family|Possible)/.test(child.textContent)?1:/^(Records|Leads)/.test(child.textContent)?2:0;
     }
     if(child.matches('.deadend'))which=2;
     groups[which].el.append(child);
