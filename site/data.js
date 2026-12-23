@@ -1317,17 +1317,3455 @@ window.FAMILY = {
   ],
 
   places: [
-    { name: "Creggan Bane Glebe", sub: "Crossmaglen, Co. Armagh", lat: 54.0785, lng: -6.6087, branch: "begley", text: "Agnes Begley’s home townland. Begleys farmed here from at least 1828." },
-    { name: "Yonkers & Crestwood", sub: "Westchester County", lat: 40.9551, lng: -73.8235, branch: "kent", text: "Home of Dr. Francis Kent’s family, and later of Paul and Rosemary LaSalle and Annunciation parish." },
-    { name: "The Bronx", sub: "New York City", lat: 40.8448, lng: -73.8648, branch: "lasalle", text: "Where Paul La Salle and Rosemary Kent took out their marriage license in 1952." },
-    { name: "Missouri", sub: "Town not yet known", lat: 38.9, lng: -92.5, branch: "lasalle", approx: true, text: "Paul LaSalle’s birthplace in 1923, per his Army enlistment record." },
-    { name: "Ohio", sub: "Town not yet known", lat: 40.2, lng: -82.8, branch: "lasalle", approx: true, text: "Where Paul’s older brother Philip Jr. was born in 1921." },
-    { name: "Knocknagashel West", sub: "near Castleisland, Co. Kerry", lat: 52.384, lng: -9.336, branch: "roche", text: "Probable home of Mary O’Connell’s family in 1901 and 1911." }
+ {
+  "name": "Creggan Bane Glebe",
+  "sub": "Crossmaglen, Co. Armagh, Northern Ireland",
+  "lat": 54.0845,
+  "lng": -6.5682,
+  "approx": false,
+  "branch": "begley",
+  "people": [
+   20,
+   21,
+   10,
+   11,
+   22,
+   23
   ],
+  "years": "1864–1952",
+  "text": "The Begley farm: the valuation books show John Begley renting lot 18 from 1864, owning lots 16 and 18 “in fee” by about 1880–81, and passing the farm to his son Henry in 1912. The 1901 census lists John, Margaret and Henry here, with Patrick and Catherine Rice and their baby Agnes nearby; Henry and Agnes Rice’s daughters Mary (1926) and Margaret (1928) gave Creggan Bane as their birthplace.",
+  "src": [
+   "griff18",
+   "wb3",
+   "wb4",
+   "proni1912",
+   "c1",
+   "c5",
+   "riceC1901",
+   "ssMary",
+   "ssMargaret",
+   "town"
+  ]
+ },
+ {
+  "name": "Crossmaglen",
+  "sub": "Upper Creggan parish, Co. Armagh, Northern Ireland",
+  "lat": 54.0772,
+  "lng": -6.6074,
+  "approx": false,
+  "branch": "begley",
+  "people": [
+   44,
+   45,
+   22,
+   5,
+   88,
+   89,
+   40,
+   41,
+   80,
+   81
+  ],
+  "years": "1827–1932",
+  "text": "Francis Rice lived in Crossmaglen and died there in 1887; his son Patrick was born here on 12 March 1877, and his widow Catherine (Shevlin) lived on North Street in 1901. Agnes Begley’s Social Security record gives Crossmaglen as her birthplace (24 December 1932), and the Upper Creggan registers hold Francis Rice’s baptism (1827) and Henry Begley’s (1874). Possible earlier Begleys (unproven links): John Begley Sr. married Bridget Leenechan at Upper Creggan in 1828, and Terence Begley and Rose Waters had children baptised there in 1812–21.",
+  "src": [
+   "bPatRice",
+   "wb10",
+   "bapFrancisR",
+   "ssAgnes",
+   "bHenryBirth",
+   "wb6",
+   "wb7"
+  ]
+ },
+ {
+  "name": "Sheetrim",
+  "sub": "near Cullyhanna, Co. Armagh, Northern Ireland",
+  "lat": 54.1117,
+  "lng": -6.6082,
+  "approx": false,
+  "branch": "begley",
+  "people": [
+   22,
+   23,
+   11
+  ],
+  "years": "1911",
+  "text": "In the 1911 census Patrick Rice, farm labourer, and Catherine (Quinn) lived at Sheetrim in Cullyhanna DED with eight children, among them Agness, 10, who became Agnes Begley.",
+  "src": [
+   "riceC1911"
+  ]
+ },
+ {
+  "name": "Cullyhanna Little",
+  "sub": "Lower Creggan parish, Co. Armagh, Northern Ireland",
+  "lat": 54.1242,
+  "lng": -6.6001,
+  "approx": false,
+  "branch": "begley",
+  "people": [
+   46,
+   47,
+   23,
+   92,
+   93,
+   94,
+   95
+  ],
+  "years": "1871–1911",
+  "text": "Bernard Quinn and Ellen Smyth farmed here; Catherine Quin was born on 6 November 1872 to “Bernard Quin and Ellen Smith, of Cullyhanna Little”. In 1911 Bernard, 67, said he had been married 40 years. A Bernard Quinn, possibly his father, farmed here and died here in 1881; an Ellin Smith baptised at Lower Creggan in 1847 to John Smith and Rose Quinn may be Ellen (possible only).",
+  "src": [
+   "bCathQ",
+   "marQS1871",
+   "wb12",
+   "wb13"
+  ]
+ },
+ {
+  "name": "Courtbane",
+  "sub": "Creggan parish, Co. Louth, Ireland",
+  "lat": 54.0492,
+  "lng": -6.5681,
+  "approx": false,
+  "branch": "begley",
+  "people": [
+   42,
+   43,
+   21
+  ],
+  "years": "1849–1901",
+  "text": "Griffith’s Valuation (1854) shows Henry McArdle farming at Courtbane, with Fergus McArdle on the next lot; he died at Creggan on 25 July 1870, aged 67. His probable daughter Margaret, who married John Begley, gave County Louth as her birthplace in 1911.",
+  "src": [
+   "griffCourt",
+   "dHenryMcA",
+   "bapFelix",
+   "c5"
+  ]
+ },
+ {
+  "name": "Ballynahown",
+  "sub": "near Croom, Co. Limerick, Ireland",
+  "lat": 52.5315,
+  "lng": -8.7389,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   16,
+   17,
+   8,
+   34
+  ],
+  "years": "1904–1926",
+  "text": "In the 1911 census Michael Roche, labourer, and Margaret (Naughton) lived here with seven children, Patrick, 8½, among them, and Margaret’s widowed father Thomas Naughton, 78. Their son David was born at “Ballinshown”, Croom, in 1904, and in 1926 Patrick gave his father’s address as Ballinahown when he sailed for New York.",
+  "src": [
+   "c1911bal",
+   "bDavidRoche",
+   "cedric1926"
+  ]
+ },
+ {
+  "name": "Cloongownagh",
+  "sub": "Adare North, Co. Limerick, Ireland",
+  "lat": 52.5962,
+  "lng": -8.8164,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   16,
+   17,
+   32
+  ],
+  "years": "1901–1911",
+  "text": "In 1901 Michael and Margaret Roche lived here with their baby Mary, a few doors from Michael’s widowed father Pat Roche, 47, a shepherd, and his younger children; Pat was still a shepherd here in 1911. The townland was part of George Fosbery’s estate.",
+  "src": [
+   "c1901clo",
+   "rocheKids",
+   "wrl7"
+  ]
+ },
+ {
+  "name": "Mondellihy",
+  "sub": "near Adare, Co. Limerick, Ireland",
+  "lat": 52.5835,
+  "lng": -8.7774,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   32,
+   33
+  ],
+  "years": "1872–1880s",
+  "text": "Patrick Roche, shepherd, and Mary Morrissy registered their children at Croom from 1872; Bridget’s birth record (1876) gives the family’s home as Mondellihy, also Fosbery-estate land.",
+  "src": [
+   "rocheKids",
+   "bMichaelR"
+  ]
+ },
+ {
+  "name": "Croom",
+  "sub": "Co. Limerick, Ireland",
+  "lat": 52.5155,
+  "lng": -8.7198,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   8,
+   16,
+   32,
+   33
+  ],
+  "years": "1851–1926",
+  "text": "Michael Roche (1872) and his son Patrick (1902) were born in Croom registration district, where Michael’s marriage to Margaret Naughton was registered in 1898; Patrick, 23, labourer, “of Croom”, sailed for New York in 1926. In 1851 a Michael Roche and a John Morrissy were next-door householders on Main Street, Croom (possible kin).",
+  "src": [
+   "bMichaelR",
+   "marRN1898",
+   "bPatrickR",
+   "cedric1926",
+   "wrl12"
+  ]
+ },
+ {
+  "name": "Adare",
+  "sub": "Co. Limerick, Ireland",
+  "lat": 52.5637,
+  "lng": -8.7924,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   34,
+   35,
+   17
+  ],
+  "years": "1859–1872",
+  "text": "Thomas Naughton married Margaret Hanly in the Catholic parish of Adare on 27 November 1859; their daughter Ellen was baptised here in 1863, and Margaret Naughton was born at Adare on 13 May 1872.",
+  "src": [
+   "marNH1859",
+   "wrl5",
+   "bMargaretN"
+  ]
+ },
+ {
+  "name": "Knocknagashel West",
+  "sub": "Knocknagoshel, Co. Kerry, Ireland",
+  "lat": 52.3344,
+  "lng": -9.3997,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   18,
+   19,
+   9,
+   36,
+   79
+  ],
+  "years": "1853–1922",
+  "text": "Griffith’s Valuation (1853) shows Joseph Connell holding lots 17 and 18 here (and lot 6 in Knocknagashel East) and Johanna Long holding lots 45–46, about 61 acres. David J. O’Connell farmed here with Julia (O’Connor) in 1901 and 1911, with nine children, Mary among them, and Mary gave Knocknagoshel as her home when she sailed in 1922.",
+  "src": [
+   "griffKnock",
+   "kgv1",
+   "kgv2",
+   "ker1901",
+   "ker1911",
+   "arr1922"
+  ]
+ },
+ {
+  "name": "Knocknagashel Village",
+  "sub": "Knocknagoshel, Co. Kerry, Ireland",
+  "lat": 52.3233,
+  "lng": -9.3827,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   38,
+   39,
+   79,
+   19,
+   18
+  ],
+  "years": "1869–1924",
+  "text": "Julia O’Connor was born at Knocknagashel on 19 May 1869 to David Connor and Julia Long; in 1901 the widowed Julia O’Connor, 59, farmed in Knocknagashel Village with three sons and her mother Johanna Long, 94. In 1916 a David O’Connell of Knocknagoshel signed the petition to make it a parish separate from Brosna.",
+  "src": [
+   "bJuliaOC",
+   "kerLong1901",
+   "kdJulia",
+   "kerPet"
+  ]
+ },
+ {
+  "name": "Brosna",
+  "sub": "Co. Kerry, Ireland",
+  "lat": 52.312,
+  "lng": -9.2662,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   36,
+   37,
+   18
+  ],
+  "years": "1867–1916",
+  "text": "David Connell, son of Joseph Connell and Mary Horan, was born on 8 July 1867 and baptised at Brosna; Knocknagoshel belonged to Brosna parish until 1916, so the family’s baptisms are in the Brosna registers.",
+  "src": [
+   "bDavidOC",
+   "kerPet"
+  ]
+ },
+ {
+  "name": "Tramore",
+  "sub": "Co. Waterford, Ireland",
+  "lat": 52.1836,
+  "lng": -7.1496,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   63
+  ],
+  "years": "before c.1870",
+  "text": "A 1929 Hastings News article on Richard Dunn’s 78th birthday says his first wife, Mary O’Brien, was “from Traymoore, County Waterford”, almost certainly Tramore. Richard was born in County Waterford in 1851; his town is not recorded.",
+  "src": [
+   "hn1929",
+   "obRichardDunn"
+  ]
+ },
+ {
+  "name": "Castlerea",
+  "sub": "Co. Roscommon, Ireland",
+  "lat": 53.7616,
+  "lng": -8.4858,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   112,
+   113
+  ],
+  "years": "before c.1850",
+  "text": "Possible origin only: in 1860 the elder Kents were servants in the house of Rev. John McDermott at White Creek, New York, whose birthplace was written “Castleray”, and the census taker dittoed it for them.",
+  "src": [
+   "kent1860wc"
+  ]
+ },
+ {
+  "name": "Schaghticoke",
+  "sub": "Rensselaer County, New York",
+  "lat": 42.8944,
+  "lng": -73.5872,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   112,
+   113,
+   56
+  ],
+  "years": "c.1850–1855",
+  "text": "The 1855 state census lists John Kent, 56, “Father”, his wife Margaret, John Kent Jr., 24, shoemaker, and Bridget, Patrick and Thomas, all born in Ireland and five years in the town.",
+  "src": [
+   "kent1855",
+   "wk5"
+  ]
+ },
+ {
+  "name": "Easton",
+  "sub": "Washington County, New York",
+  "lat": 42.9934,
+  "lng": -73.5523,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   56,
+   57
+  ],
+  "years": "1860",
+  "text": "The 1860 census finds John Kent, 28, shoemaker, and Mary, 30, with their children John, Thomas and Delia at Easton.",
+  "src": [
+   "kent1860"
+  ]
+ },
+ {
+  "name": "White Creek",
+  "sub": "Washington County, New York",
+  "lat": 42.9701,
+  "lng": -73.2912,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   112,
+   113
+  ],
+  "years": "1860–1874",
+  "text": "In 1860 John Kent, 60, Margaret, 56, Bridget and Thomas worked in the household of Rev. John McDermott at White Creek; in 1870 the widowed Margaret headed a household here with her daughter Bridget Doyle’s family.",
+  "src": [
+   "kent1860wc",
+   "wk1"
+  ]
+ },
+ {
+  "name": "Eagle Bridge",
+  "sub": "Hoosick / White Creek, New York",
+  "lat": 42.9501,
+  "lng": -73.3962,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   112,
+   113,
+   56
+  ],
+  "years": "1865",
+  "text": "In June 1865 John Kent Sr. lived in a $700 frame house at White Creek ED 1 (Eagle Bridge) with Margaret, “mother of 12 children”. On 18 August 1865 his son John, a Hoosick Falls shoemaker, was killed by the Troy & Boston express just above Eagle Bridge, and John Sr. died ten days later, aged 76.",
+  "src": [
+   "wk1",
+   "tdt1865",
+   "wk2"
+  ]
+ },
+ {
+  "name": "Cambridge",
+  "sub": "Washington County, New York",
+  "lat": 43.0281,
+  "lng": -73.3812,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   112,
+   113
+  ],
+  "years": "1865–1874",
+  "text": "John Kent Sr. (d. 1865, aged 76) and Margaret (d. 1874, aged 67) are buried at St. Patrick’s Cemetery, Cambridge, Section C, Row 11.",
+  "src": [
+   "wk2",
+   "wk3"
+  ]
+ },
+ {
+  "name": "Hoosick Falls",
+  "sub": "Rensselaer County, New York",
+  "lat": 42.9007,
+  "lng": -73.3516,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   56,
+   57,
+   28,
+   29
+  ],
+  "years": "1865–1891",
+  "text": "John Kent, shoemaker, was at Hoosick by 1865; his widow Mary (Kelly) kept house at Hoosick Falls in 1880 with her son Patrick, 19, a moulder, and died there in 1889. Patrick and Minnie Kent’s first sons were born here (1888/89 and 1891), and the family stone at St. Mary’s reads “John Kent 1830–1865; Mary his wife 1829–1889”.",
+  "src": [
+   "kent1865",
+   "wk6",
+   "kentStone",
+   "dThomasKent",
+   "dJamesKent"
+  ]
+ },
+ {
+  "name": "1247 Park Avenue",
+  "sub": "Manhattan, New York City",
+  "lat": 40.7867,
+  "lng": -73.9516,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   28,
+   29
+  ],
+  "years": "1901",
+  "text": "Patrick Kent, a New York City policeman, died here on 9 July 1901, leaving Minnie with seven young children.",
+  "src": [
+   "dPatrickKent"
+  ]
+ },
+ {
+  "name": "Washington Heights",
+  "sub": "Upper Manhattan, New York City",
+  "lat": 40.846,
+  "lng": -73.936,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   29,
+   14,
+   30,
+   31,
+   15
+  ],
+  "years": "1915–1929",
+  "text": "The Kents and Ladicks lived a few blocks apart: Albert and Helen Ladick at 185 Audubon Avenue (1915), and Minnie Kent with Francis, John F. and Mary L. at 510 West 171st Street (1924 voter list). Dr. Francis E. Kent was at 601 West 190th Street in 1929.",
+  "src": [
+   "trow1915",
+   "vote1924",
+   "col1923",
+   "amd1929"
+  ]
+ },
+ {
+  "name": "Columbia College",
+  "sub": "Morningside Heights, Manhattan",
+  "lat": 40.8075,
+  "lng": -73.9626,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   14
+  ],
+  "years": "1923",
+  "text": "Francis Eugene Kent took his A.B. at Columbia College in 1923.",
+  "src": [
+   "col1923",
+   "cct1961"
+  ]
+ },
+ {
+  "name": "Roosevelt Hospital",
+  "sub": "Midtown West, Manhattan",
+  "lat": 40.77,
+  "lng": -73.987,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   14
+  ],
+  "years": "c.1938",
+  "text": "Dr. Francis E. Kent was an assistant surgeon in the outpatient department of Roosevelt Hospital (American Medical Directory).",
+  "src": [
+   "amdyonk"
+  ]
+ },
+ {
+  "name": "Long Island College Hospital",
+  "sub": "Cobble Hill, Brooklyn",
+  "lat": 40.69,
+  "lng": -73.9975,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   14
+  ],
+  "years": "1926",
+  "text": "Francis Eugene Kent graduated in medicine from Long Island College Hospital in the class of 1926.",
+  "src": [
+   "lich",
+   "amd1929"
+  ]
+ },
+ {
+  "name": "Cliff Street",
+  "sub": "Lower Manhattan, New York City",
+  "lat": 40.7086,
+  "lng": -74.005,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   58
+  ],
+  "years": "1860",
+  "text": "James Purfield was naturalized in the New York Court of Common Pleas on 17 September 1860, giving his address as 27 Cliff Street (probable match).",
+  "src": [
+   "wp1"
+  ]
+ },
+ {
+  "name": "Ellis Island",
+  "sub": "New York Harbor",
+  "lat": 40.6995,
+  "lng": -74.0396,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   9,
+   8
+  ],
+  "years": "1922–1926",
+  "text": "Mary O’Connell, 18, of Knocknagoshel, landed at Ellis Island from the Centennial State on 20 March 1922, going to her cousin Mrs Nellie Brosnahan. Patrick Roche, 23, labourer of Croom, arrived at New York on the Cedric on 20 April 1926.",
+  "src": [
+   "arr1922",
+   "cedric1926"
+  ]
+ },
+ {
+  "name": "West 102nd Street",
+  "sub": "Manhattan Valley, New York City",
+  "lat": 40.7975,
+  "lng": -73.9655,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   8
+  ],
+  "years": "1926",
+  "text": "Patrick Roche’s destination in April 1926: his uncle Thomas Roche at 126 West 102nd Street.",
+  "src": [
+   "cedric1926"
+  ]
+ },
+ {
+  "name": "St Ignatius Loyola",
+  "sub": "Park Avenue, Upper East Side, Manhattan",
+  "lat": 40.7795,
+  "lng": -73.9578,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   8,
+   9
+  ],
+  "years": "1929",
+  "text": "Patrick Roche and Mary O’Connell married at St Ignatius Loyola, 980 Park Avenue, on 10 February 1929; Mary was then living at 1109 Madison Avenue.",
+  "src": [
+   "mar1929"
+  ]
+ },
+ {
+  "name": "Mott Haven",
+  "sub": "South Bronx, New York City",
+  "lat": 40.8097,
+  "lng": -73.9227,
+  "approx": true,
+  "branch": "roche",
+  "people": [
+   8
+  ],
+  "years": "1929",
+  "text": "At his 1929 marriage Patrick Roche, labourer, gave his address as 351 East 136th (or 138th) Street, in Mott Haven.",
+  "src": [
+   "mar1929"
+  ]
+ },
+ {
+  "name": "East Harlem",
+  "sub": "Manhattan, New York City",
+  "lat": 40.8026,
+  "lng": -73.9365,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   8
+  ],
+  "years": "1942",
+  "text": "Patrick Roche’s 1942 draft card gives 186 East 123rd Street and his work at the Riverside Coal Yard, 144th Street and the Harlem River.",
+  "src": [
+   "draftPR"
+  ]
+ },
+ {
+  "name": "Washington Avenue, Tremont",
+  "sub": "Bronx, New York City",
+  "lat": 40.8527,
+  "lng": -73.893,
+  "approx": true,
+  "branch": "roche",
+  "people": [
+   8,
+   9,
+   4
+  ],
+  "years": "1940–1950",
+  "text": "The 1940 census finds Patrick, Mary, Thomas, 10, and Marion, 9, in the Bronx. In 1950 Mary T. Roche, separated, a nurse’s helper, lived at 2170 Washington Avenue with Thomas P., 20, an office worker at a broadcasting company, and Marion, 19.",
+  "src": [
+   "cen1940roche",
+   "cen1950"
+  ]
+ },
+ {
+  "name": "Kingsbridge Heights",
+  "sub": "Bronx, New York City",
+  "lat": 40.8712,
+  "lng": -73.9033,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6,
+   7
+  ],
+  "years": "1952–1962",
+  "text": "Paul La Salle and Rosemary Kent took out their marriage licence in the Bronx in 1952 (no. 4622); Archdiocese of New York baptism registers give their address as 2629 Sedgwick Avenue from 1954 to 1962.",
+  "src": [
+   "mar"
+  ]
+ },
+ {
+  "name": "Carpenter Avenue, Williamsbridge",
+  "sub": "Bronx, New York City",
+  "lat": 40.8885,
+  "lng": -73.8607,
+  "approx": true,
+  "branch": "kent",
+  "people": [
+   29
+  ],
+  "years": "1908–1934",
+  "text": "Mary (Minnie) Kent died at 4004 Carpenter Avenue on 11 March 1934; her mother Ellen Purfield had also died in the Bronx, on 17 May 1908.",
+  "src": [
+   "dMaryKent",
+   "dEllenP"
+  ]
+ },
+ {
+  "name": "East 239th Street, Wakefield",
+  "sub": "Bronx, New York City",
+  "lat": 40.8993,
+  "lng": -73.8582,
+  "approx": true,
+  "branch": "kent",
+  "people": [
+   62
+  ],
+  "years": "1940",
+  "text": "Richard Dunn, gardener, died at 305 East 239th Street on 12 January 1940, aged 88, attended by Dr. Francis E. Kent; he is buried at St. Joseph’s Cemetery, Yonkers.",
+  "src": [
+   "dRichardDunn"
+  ]
+ },
+ {
+  "name": "Calvary Cemetery",
+  "sub": "Queens, New York City",
+  "lat": 40.7332,
+  "lng": -73.931,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   58,
+   59,
+   29
+  ],
+  "years": "1876–1934",
+  "text": "The Purfield stone reads “James Purfield died June 1, 1876 aged 39; Ellen his wife died May 17, 1908 aged 65”, with infant daughters Annie and Nellie; Mary (Purfield) Kent was buried at Calvary in 1934.",
+  "src": [
+   "purfStone",
+   "dMaryKent"
+  ]
+ },
+ {
+  "name": "Newark",
+  "sub": "Essex County, New Jersey",
+  "lat": 40.7357,
+  "lng": -74.1724,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   58,
+   59,
+   29
+  ],
+  "years": "1863",
+  "text": "Mary Anne Purfield was born in Newark on 4 December 1863 and baptised at St Patrick’s Pro-Cathedral on Christmas Day; her parents James Purfield and Ellen Cronin lived in Newark in the 1860s.",
+  "src": [
+   "bapMaryP",
+   "dMaryKent"
+  ]
+ },
+ {
+  "name": "Jersey City",
+  "sub": "Hudson County, New Jersey",
+  "lat": 40.7178,
+  "lng": -74.0431,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   58,
+   59
+  ],
+  "years": "1876",
+  "text": "James Purfield died at 218 Scott Street, Jersey City, on 1 June 1876.",
+  "src": [
+   "wp2",
+   "purfStone"
+  ]
+ },
+ {
+  "name": "Bayonne",
+  "sub": "Hudson County, New Jersey",
+  "lat": 40.6687,
+  "lng": -74.1143,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   62,
+   63
+  ],
+  "years": "c.1870–1873",
+  "text": "Richard Dunn worked as a gardener at Bayonne for about three years and there “met and married his first wife, Miss Mary O’Brien” (Hastings News, 1929).",
+  "src": [
+   "hn1929",
+   "obRichardDunn"
+  ]
+ },
+ {
+  "name": "Dover",
+  "sub": "Morris County, New Jersey",
+  "lat": 40.884,
+  "lng": -74.5621,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   24,
+   12
+  ],
+  "years": "1910",
+  "text": "The 1910 census finds George Lozlle with his son Philip, 18, at Dover, New Jersey.",
+  "src": [],
+  "ref": "FamilySearch tree harvest (work/agents/familysearch), 1910 US census"
+ },
+ {
+  "name": "Hastings-on-Hudson",
+  "sub": "Westchester County, New York",
+  "lat": 40.9945,
+  "lng": -73.879,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   62,
+   63,
+   31
+  ],
+  "years": "1868–1940",
+  "text": "Richard Dunn came to Hastings about 1868, aged 17, and worked in the marble quarry, then spent sixty years as a gardener and estate superintendent here, 25 of them on the Robert Behr estate. Helen Gertrude Dunn was born here on 7 August 1877, and in 1891 Richard “and Mary his wife” sold six Hastings building lots to Maurice Dunn.",
+  "src": [
+   "hn1929",
+   "obRichardDunn",
+   "ssHelenD",
+   "deed1891",
+   "cen1880dunn"
+  ]
+ },
+ {
+  "name": "Yonkers",
+  "sub": "Westchester County, New York",
+  "lat": 40.9312,
+  "lng": -73.8988,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   12,
+   13,
+   6
+  ],
+  "years": "c.1929–2016",
+  "text": "The 1930 census finds Phillip J. LaSalle, Mary and their children, Paul, 7, among them, in Yonkers; Philip Jr. went to Roosevelt High School, and Philip died here on 19 May 1967 after 38 years in the city. Paul is buried at St. Mary’s Cemetery, Yonkers.",
+  "src": [
+   "cen1930ls",
+   "hs1950b",
+   "hs1967",
+   "obPL"
+  ]
+ },
+ {
+  "name": "McLean Avenue, Yonkers",
+  "sub": "Westchester County, New York",
+  "lat": 40.904,
+  "lng": -73.865,
+  "approx": true,
+  "branch": "kent",
+  "people": [
+   14,
+   15,
+   7
+  ],
+  "years": "1938–1948",
+  "text": "Dr. Francis E. Kent practised at 928 McLean Avenue by 1938 and registered for the 1942 draft from Yonkers; the New York Times gives the family home in 1948 as 19 Heights Drive, Yonkers.",
+  "src": [
+   "amdyonk",
+   "draft1942",
+   "nyt1948a"
+  ]
+ },
+ {
+  "name": "Crestwood",
+  "sub": "Yonkers, Westchester County, New York",
+  "lat": 40.9579,
+  "lng": -73.8207,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6,
+   7
+  ],
+  "years": "c.1964–2016",
+  "text": "Paul and Rosemary LaSalle lived in Crestwood from the mid-1960s; Annunciation parish gave Paul its Gabriel Award in 2010 and held his funeral Mass in 2016, and the parish school remembers Rosemary.",
+  "src": [
+   "award",
+   "fagPL",
+   "school"
+  ]
+ },
+ {
+  "name": "Holy Mount Cemetery",
+  "sub": "Eastchester, Westchester County, New York",
+  "lat": 40.9645,
+  "lng": -73.8037,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   12
+  ],
+  "years": "1950–1967",
+  "text": "Philip J. LaSalle was buried at Holy Mount Cemetery in 1967, as his son Philip Jr. had been in 1950.",
+  "src": [
+   "hs1967",
+   "hs1950b"
+  ],
+  "relatives": [
+   "Philip J. LaSalle Jr. (brother of 6)"
+  ]
+ },
+ {
+  "name": "Gate of Heaven Cemetery",
+  "sub": "Hawthorne, Westchester County, New York",
+  "lat": 41.0881,
+  "lng": -73.7954,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   5,
+   4
+  ],
+  "years": "2005–2020",
+  "text": "Agnes Roche, 72, was buried here on 10 February 2005, and Thomas P. Roche, 91, in the same grave in December 2020 (Section 24, Block 2, Row 62).",
+  "src": [
+   "goh"
+  ]
+ },
+ {
+  "name": "Croton Falls",
+  "sub": "Westchester County, New York",
+  "lat": 41.3481,
+  "lng": -73.6622,
+  "approx": false,
+  "branch": "begley",
+  "people": [
+   5
+  ],
+  "years": "1989",
+  "text": "Mary (Begley) McGeever’s 1989 obituary names her sister “Agnes Roche of Croton Falls”.",
+  "src": [
+   "mhp1989"
+  ]
+ },
+ {
+  "name": "Melville",
+  "sub": "Suffolk County, New York",
+  "lat": 40.7836,
+  "lng": -73.4076,
+  "approx": false,
+  "branch": "roche",
+  "people": [
+   4
+  ],
+  "years": "2020",
+  "text": "Thomas P. Roche, 91, “of Melville, NY”, died on 4 December 2020 (cemetery and Find a Grave record).",
+  "src": [
+   "goh"
+  ]
+ },
+ {
+  "name": "Amityville",
+  "sub": "Suffolk County, New York",
+  "lat": 40.679,
+  "lng": -73.4171,
+  "approx": false,
+  "branch": "kent",
+  "people": [
+   30,
+   31,
+   15
+  ],
+  "years": "1926–1967",
+  "text": "The Ladicks had moved to Amityville by 1926; their daughter Alberta married at St. Martin of Tours here in 1937, with her sister Helen Ladick Kent as witness. Albert (d. 1944), Helen G. (d. 1967) and their daughter Helen Kent are buried in the Ladick plot at Trinity R.C. Cemetery, North Amityville.",
+  "src": [
+   "mar1937",
+   "nysdi1944",
+   "fagAL",
+   "fagHG",
+   "fagHK"
+  ]
+ },
+ {
+  "name": "Port Chester",
+  "sub": "Town of Rye, Westchester County, New York",
+  "lat": 41.0018,
+  "lng": -73.6657,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   24,
+   25,
+   12
+  ],
+  "years": "1896–1900",
+  "text": "In 1900 George Lazell, born February 1866 in Vermont, his wife “Lerna” and their sons George, 13, and Phillip, 8, lived at Port Chester; in 1896 a Civil War pension was granted to the “minor of Philip Loeselle, Port Chester”.",
+  "src": [
+   "lqCen1900",
+   "pensionPL"
+  ]
+ },
+ {
+  "name": "Cohoes",
+  "sub": "Albany County, New York",
+  "lat": 42.7742,
+  "lng": -73.7001,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   12,
+   24,
+   25
+  ],
+  "years": "1891",
+  "text": "Philip Joseph LaSalle (Loselle) was born at Cohoes, a mill town with a large French-Canadian community, on 8 November 1891, as his World War I draft registration records.",
+  "src": [
+   "fsPhilip"
+  ]
+ },
+ {
+  "name": "Troy",
+  "sub": "Rensselaer County, New York",
+  "lat": 42.7284,
+  "lng": -73.6918,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   12,
+   13,
+   24,
+   25
+  ],
+  "years": "1913–1951",
+  "text": "Philip J. LaSalle and Mary Mae Keefe married at Troy on 2 February 1913. George LaSalle died in Troy on 22 December 1941 and was buried in St. Mary’s Cemetery; Delina, who “came to Troy as a young girl”, died here in August 1951.",
+  "src": [
+   "fsPhilip",
+   "lqDeath",
+   "ttr1941",
+   "ttr1951"
+  ]
+ },
+ {
+  "name": "Green Island",
+  "sub": "Albany County, New York",
+  "lat": 42.7444,
+  "lng": -73.6915,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   24,
+   25
+  ],
+  "years": "1930",
+  "text": "George and Delina were living at Green Island at the 1930 census, near their daughter Maude Dunphy.",
+  "src": [],
+  "ref": "site/research.js details #25 (1930 US census)"
+ },
+ {
+  "name": "Lansingburgh",
+  "sub": "Troy, Rensselaer County, New York",
+  "lat": 42.7702,
+  "lng": -73.6753,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   54,
+   55,
+   27
+  ],
+  "years": "1860",
+  "text": "Possible: the 1860 census at Lansingburgh shows “Mickle” Grady, 30, a day labourer, Ellen, 30, Mary, 3, and Mickle, 9 months, a family that fits Mary Grady and her brother Michael.",
+  "src": [
+   "kgCen1860"
+  ]
+ },
+ {
+  "name": "Potsdam",
+  "sub": "St. Lawrence County, New York",
+  "lat": 44.6698,
+  "lng": -74.9813,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   52,
+   53,
+   26,
+   27,
+   13,
+   55
+  ],
+  "years": "c.1868–1918",
+  "text": "The Keefes moved from Ipswich to Potsdam about 1868; Andrew worked for the Clarkson family and died here in 1908, and his son Edward, a stonecutter, married Mary Grady, whose daughter Mary Mae was born here on 11 February 1894. Edward died in 1901 (Old St Mary’s Cemetery, lot 50F); Mary kept house here with her mother Ellen until Ellen’s death in 1911, and died herself in 1918.",
+  "src": [
+   "kgCen1870",
+   "wkg02",
+   "kgCen1900",
+   "kgCen1910",
+   "kgDeathE",
+   "wkg11",
+   "kgDeathM",
+   "fsMary"
+  ]
+ },
+ {
+  "name": "Canton",
+  "sub": "St. Lawrence County, New York",
+  "lat": 44.5956,
+  "lng": -75.1691,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   55,
+   27
+  ],
+  "years": "1870–1911",
+  "text": "Ellen (Powers) Grady lived at Canton from 1870, keeping house for her widowed brother Morris Powers in 1880; her daughter Mary Grady was a dressmaker in Dr. Jonas Conkey’s household here in 1880. Ellen is buried at St. Mary’s, Canton.",
+  "src": [
+   "wkg01",
+   "kgMichael",
+   "wkg08"
+  ]
+ },
+ {
+  "name": "Oswegatchie",
+  "sub": "near Ogdensburg, St. Lawrence County, New York",
+  "lat": 44.6975,
+  "lng": -75.4925,
+  "approx": true,
+  "branch": "lasalle",
+  "people": [
+   27
+  ],
+  "years": "1870",
+  "text": "In 1870 Mary O’Grady, 13, was living at Oswegatchie with Edmund and Elizabeth Powers, probably her uncle and aunt.",
+  "src": [],
+  "ref": "site/research.js details #27 (1870 US census)"
+ },
+ {
+  "name": "Massena",
+  "sub": "St. Lawrence County, New York",
+  "lat": 44.9301,
+  "lng": -74.8922,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   13
+  ],
+  "years": "1977",
+  "text": "Mary Mae (Keefe) LaSalle died at Massena on 19 September 1977.",
+  "src": [
+   "fsMary"
+  ]
+ },
+ {
+  "name": "Utica",
+  "sub": "Oneida County, New York",
+  "lat": 43.1009,
+  "lng": -75.2327,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6
+  ],
+  "years": "1950",
+  "text": "Paul’s older brother Philip J. LaSalle Jr., 29, of Yonkers, died at Faxton Hospital, Utica, on 5 September 1950 of burns from the Robinson Airlines crash of the day before.",
+  "src": [
+   "nysdi1950",
+   "kdf1950",
+   "hs1950b"
+  ],
+  "relatives": [
+   "Philip J. LaSalle Jr. (brother of 6)"
+  ]
+ },
+ {
+  "name": "Ipswich",
+  "sub": "Essex County, Massachusetts",
+  "lat": 42.6793,
+  "lng": -70.8412,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   52,
+   53,
+   26
+  ],
+  "years": "1855–c.1868",
+  "text": "Andrew Keefe was 16 in Moses Kinsman’s Ipswich household in 1855, and he and Mary Cronin were both “of Ipswich” when they married; their son Edmund (Edward) was born here on 30 January 1858.",
+  "src": [
+   "wkg03",
+   "kgMar1856",
+   "kgBirth",
+   "kgCen1865"
+  ]
+ },
+ {
+  "name": "Newburyport",
+  "sub": "Essex County, Massachusetts",
+  "lat": 42.8117,
+  "lng": -70.8719,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   52,
+   53
+  ],
+  "years": "1856",
+  "text": "Andrew Keefe and Mary Cronin married at Newburyport on 14 January 1856; the record names his parents as Edmund and Mary Keif and hers as Cornelius and Catherine Cronin.",
+  "src": [
+   "kgMar1856"
+  ]
+ },
+ {
+  "name": "Rutland",
+  "sub": "Rutland County, Vermont",
+  "lat": 43.6106,
+  "lng": -72.9726,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   98,
+   99,
+   49,
+   48
+  ],
+  "years": "1844–1874",
+  "text": "The 1850 census lists Francis Joslin (Gosselin), 44, and Sophia, 40, both born in Canada, with their children at Rutland. Maria Joslin married Philip (Loiselle), a shoemaker, here in August 1862, the month he enlisted in Co. K, 12th Vermont Infantry, and Rutland’s French Catholic church recorded their children George (1866) and Sophia Ada (1870).",
+  "src": [
+   "lqCen1850",
+   "lqMar1862",
+   "vt12roster",
+   "wl1",
+   "lqAda",
+   "wl5"
+  ]
+ },
+ {
+  "name": "Pittsford",
+  "sub": "Rutland County, Vermont",
+  "lat": 43.7064,
+  "lng": -73.0278,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   48,
+   49,
+   24
+  ],
+  "years": "1866–1870",
+  "text": "George was born at Pittsford in February 1866 (town and French-church records; his mother Maria “of Pittsford”); the 1870 census lists Philip Lasell, 30, shoemaker, Maria, 26, Nellie, George, 4, and Elizabeth here.",
+  "src": [
+   "lqBirth",
+   "wl1",
+   "lqCen1870"
+  ]
+ },
+ {
+  "name": "Defences of Washington",
+  "sub": "Washington, D.C. area",
+  "lat": 38.88,
+  "lng": -77.1,
+  "approx": true,
+  "branch": "lasalle",
+  "people": [
+   48
+  ],
+  "years": "1862–1863",
+  "text": "Philip Loesel of Rutland served in Co. K, 12th Vermont Infantry, from October 1862 to July 1863, the regiment’s nine months in the defences of Washington.",
+  "src": [
+   "vt12roster",
+   "pensionPL"
+  ]
+ },
+ {
+  "name": "Wallingford",
+  "sub": "New Haven County, Connecticut",
+  "lat": 41.457,
+  "lng": -72.8231,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6
+  ],
+  "years": "2016",
+  "text": "Paul A. LaSalle died at Wallingford, Connecticut, on 28 January 2016 (obituary).",
+  "src": [
+   "obPL"
+  ]
+ },
+ {
+  "name": "Kansas City",
+  "sub": "Missouri",
+  "lat": 39.0997,
+  "lng": -94.5786,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   12,
+   13,
+   6
+  ],
+  "years": "1920–1923",
+  "text": "The 1920 census finds Philip Laselle, 27, and Mary with their children in Kansas City (Ward 7). Paul was born in Missouri on 11 February 1923 (Army enlistment, 1930 census), in Kansas City according to the FamilySearch tree.",
+  "src": [
+   "enlPL",
+   "cen1930ls",
+   "fsPhilip"
+  ]
+ },
+ {
+  "name": "Ohio",
+  "sub": "town not yet known",
+  "lat": 40.2,
+  "lng": -82.8,
+  "approx": true,
+  "branch": "lasalle",
+  "people": [
+   12,
+   13
+  ],
+  "years": "1921",
+  "text": "Philip J. LaSalle Jr. was born in Ohio on 25 May 1921 (Army enlistment, 1930 census); the town is not yet known.",
+  "src": [
+   "enlPJ",
+   "cen1930ls"
+  ],
+  "relatives": [
+   "Philip J. LaSalle Jr. (brother of 6)"
+  ]
+ },
+ {
+  "name": "Austin Dam",
+  "sub": "Austin, Travis County, Texas",
+  "lat": 30.2952,
+  "lng": -97.7856,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   12
+  ],
+  "years": "1939–1940",
+  "text": "In 1940 Phillip LaSalle, 48, born in New York, was a lodger in Austin with his son Phillip, 18. A 1939 article on rebuilding the Austin Dam names a “Philip La Salle, job engineer” of The Foundation Company (possible match), and Philip Jr. later attended the University of Texas.",
+  "src": [
+   "austin1939",
+   "hs1950b"
+  ]
+ },
+ {
+  "name": "Korea",
+  "sub": "Korea (US Army, 1945)",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "approx": true,
+  "branch": "lasalle",
+  "people": [
+   6
+  ],
+  "years": "1945",
+  "text": "In 1945 the Herald Statesman reported Paul Anthony LaSalle promoted to staff sergeant with the Army medical service in Korea, after three years’ service.",
+  "src": [
+   "hs1945"
+  ]
+ },
+ {
+  "name": "Détroit",
+  "sub": "Fort Pontchartrain, Michigan",
+  "lat": 42.3314,
+  "lng": -83.0458,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3194,
+   3195
+  ],
+  "years": "1710",
+  "text": "Martin Cirier, from Argenteuil, married Marie-Anne Beaune at Détroit on 12 June 1710.",
+  "src": [
+   "ng34"
+  ]
+ },
+ {
+  "name": "Québec",
+  "sub": "Québec City, Quebec, Canada",
+  "lat": 46.8128,
+  "lng": -71.206,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6278,
+   6279,
+   3139,
+   3136,
+   3137,
+   3140,
+   3141,
+   1570,
+   6316,
+   6317,
+   6374,
+   6375,
+   6396,
+   6397,
+   3156,
+   3159
+  ],
+  "years": "1619–1758",
+  "text": "Abraham Martin arrived here in 1619 and died here in 1664; Gabriel Gosselin married Françoise Lelièvre here on 18 August 1653, and Charles Allaire married Catherine Fièvre in 1663. Nicolas Godbout died here in 1674, Jean Baudet landed in 1664, and the filles du roi Marie Grandin (1670) and Catherine Clérice (1671) married Jean Baudet and Jacques Lussier at Notre-Dame de Québec.",
+  "src": [
+   "nf16",
+   "wq21",
+   "nf5",
+   "nf7",
+   "nf12",
+   "nf10",
+   "ng22",
+   "ng9",
+   "wq22",
+   "ng39",
+   "wq27",
+   "ng18",
+   "ng23"
+  ]
+ },
+ {
+  "name": "Saint-Pierre, Île d’Orléans",
+  "sub": "Île d’Orléans, Quebec, Canada",
+  "lat": 46.8875,
+  "lng": -71.0749,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   1568,
+   1569,
+   3138,
+   3136,
+   3137
+  ],
+  "years": "1683–1699",
+  "text": "Ignace Gosselin, son of the immigrant Gabriel, married Marie-Anne Ratté at Saint-Pierre on 23 November 1683, and her father Jacques Ratté died here in 1699. Gabriel Gosselin and Françoise Lelièvre had settled on the island, where Gabriel died in 1697.",
+  "src": [
+   "lqT1683",
+   "nf5",
+   "nf15",
+   "lqOrigin"
+  ]
+ },
+ {
+  "name": "Saint-Laurent, Île d’Orléans",
+  "sub": "Île d’Orléans, Quebec, Canada",
+  "lat": 46.8602,
+  "lng": -71.0065,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   784,
+   785,
+   3141,
+   3142,
+   6312,
+   6314
+  ],
+  "years": "1670–1717",
+  "text": "Joseph Gosselin married Françoise Godbout at Saint-Laurent on 25 November 1710. Marie-Marthe Bourgoin (1682), Isaac Pasquier dit Lavallée (1702, granted land near the church in 1670) and Jean Lemelin (1717) died here, and Louis Colombe settled here.",
+  "src": [
+   "lqT1710",
+   "nf13",
+   "nf14",
+   "ng19",
+   "wq11",
+   "ng21"
+  ]
+ },
+ {
+  "name": "Sainte-Famille, Île d’Orléans",
+  "sub": "Île d’Orléans, Quebec, Canada",
+  "lat": 46.9729,
+  "lng": -70.9627,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3156
+  ],
+  "years": "1673",
+  "text": "Charles Paquet was born at Sainte-Famille on 25 March 1673.",
+  "src": [
+   "ng18"
+  ]
+ },
+ {
+  "name": "Saint-François, Île d’Orléans",
+  "sub": "Île d’Orléans, Quebec, Canada",
+  "lat": 47.0019,
+  "lng": -70.8129,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3158,
+   3159,
+   6318,
+   6319
+  ],
+  "years": "1679–1709",
+  "text": "Anne Labbé was born here on 17 July 1679 and married Jean-François Allaire here in 1694; her father Pierre Labbé dit Lacroix, a Carignan soldier, died here in 1709.",
+  "src": [
+   "ng22",
+   "ng23"
+  ]
+ },
+ {
+  "name": "Château-Richer",
+  "sub": "Côte-de-Beaupré, Quebec, Canada",
+  "lat": 46.9711,
+  "lng": -71.0177,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6312,
+   6313
+  ],
+  "years": "1670",
+  "text": "Isaac Pasquier dit Lavallée married Élisabeth Meusnier at Château-Richer on 30 June 1670.",
+  "src": [
+   "ng19",
+   "wq11"
+  ]
+ },
+ {
+  "name": "Sainte-Anne-de-Beaupré",
+  "sub": "Côte-de-Beaupré, Quebec, Canada",
+  "lat": 47.0261,
+  "lng": -70.9253,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6313,
+   12626,
+   12627,
+   6312,
+   12638,
+   12639
+  ],
+  "years": "1656–1702",
+  "text": "Élisabeth Meunier was born at Sainte-Anne on 17 February 1656, and her marriage contract with Isaac Pasquier was signed at her parents’ home here in 1670; her mother Françoise Fafard died at Beaupré in 1702.",
+  "src": [
+   "ng20",
+   "wq11"
+  ]
+ },
+ {
+  "name": "Beauport",
+  "sub": "Québec City, Quebec, Canada",
+  "lat": 46.8983,
+  "lng": -71.2063,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6315
+  ],
+  "years": "1696",
+  "text": "Jeanne-Marguerite Boucault, from Saint-Germain in Paris, died at Beauport on 25 January 1696.",
+  "src": [
+   "ng21",
+   "wq23"
+  ]
+ },
+ {
+  "name": "Beaumont",
+  "sub": "Bellechasse, Quebec, Canada",
+  "lat": 46.8294,
+  "lng": -71.0105,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   1578,
+   1579,
+   3158,
+   1580,
+   1581,
+   3160,
+   790,
+   791,
+   395
+  ],
+  "years": "1696–1755",
+  "text": "Charles Paquet dit Lavallée married Marie-Charlotte Allaire at Beaumont on 29 October 1725, and her father Jean-François Allaire died here in 1721. The possible Adam line also centres here: René Adam married Anne Maillou here in 1696, Ignace Adam remarried here in 1754, and the tree gives Charlotte Adam’s birth (c.1755) at Saint-Étienne de Beaumont.",
+  "src": [
+   "ng17",
+   "ng22",
+   "ng42",
+   "wq7",
+   "ng41"
+  ]
+ },
+ {
+  "name": "Saint-Vallier",
+  "sub": "Bellechasse, Quebec, Canada",
+  "lat": 46.8926,
+  "lng": -70.8234,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3162
+  ],
+  "years": "1728",
+  "text": "Michel Maillou (possible line) died at Saint-Vallier on 2 July 1728.",
+  "src": [
+   "ng42"
+  ]
+ },
+ {
+  "name": "Sillery",
+  "sub": "Québec City, Quebec, Canada",
+  "lat": 46.7798,
+  "lng": -71.2502,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   1580
+  ],
+  "years": "1674",
+  "text": "René Adam (possible line) was born at Sillery on 10 February 1674.",
+  "src": [
+   "ng42"
+  ]
+ },
+ {
+  "name": "Trois-Rivières",
+  "sub": "Mauricie, Quebec, Canada",
+  "lat": 46.3432,
+  "lng": -72.5428,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6372,
+   6373,
+   6310,
+   6311,
+   6398,
+   6399,
+   3177,
+   6347
+  ],
+  "years": "1658–1671",
+  "text": "Pierre Pinot dit Laperle married Anne Boyer at Trois-Rivières on 14 May 1658, Jean Baudouin married Noëlle Landeau here on 12 August 1659, and Jean Gautier married Jeanne Petit here in 1671.",
+  "src": [
+   "ng8",
+   "ng4",
+   "ng39"
+  ]
+ },
+ {
+  "name": "Champlain",
+  "sub": "Mauricie, Quebec, Canada",
+  "lat": 46.4414,
+  "lng": -72.3439,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3172,
+   3173
+  ],
+  "years": "1681",
+  "text": "Paul Desmarets married Marie Tétreau at Champlain on 14 October 1681.",
+  "src": [
+   "ng25"
+  ]
+ },
+ {
+  "name": "Cap-Santé",
+  "sub": "Portneuf, Quebec, Canada",
+  "lat": 46.6702,
+  "lng": -71.7751,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3186,
+   3187
+  ],
+  "years": "1689",
+  "text": "Michel Pinot dit Laperle married Simone Baudet at Cap-Santé on 4 July 1689.",
+  "src": [
+   "ng7"
+  ]
+ },
+ {
+  "name": "Grondines",
+  "sub": "Portneuf, Quebec, Canada",
+  "lat": 46.5927,
+  "lng": -72.0406,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3196
+  ],
+  "years": "1754",
+  "text": "Pierre Gipoulon, from the diocese of Agen, died at Grondines on 25 July 1754.",
+  "src": [
+   "ng38"
+  ]
+ },
+ {
+  "name": "Lotbinière",
+  "sub": "Chaudière-Appalaches, Quebec, Canada",
+  "lat": 46.6121,
+  "lng": -71.9358,
+  "approx": true,
+  "branch": "lasalle",
+  "people": [
+   6374
+  ],
+  "years": "1680",
+  "text": "Jean Baudet was granted a concession of 10 by 30 arpents in the seigneurie of Lotbinière on 2 March 1680.",
+  "src": [
+   "ng9",
+   "wq26"
+  ]
+ },
+ {
+  "name": "Montréal",
+  "sub": "Ville-Marie, Quebec, Canada",
+  "lat": 45.5046,
+  "lng": -73.5562,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   12626,
+   12627,
+   6340,
+   6341,
+   6306,
+   6307,
+   3180,
+   3181,
+   3178,
+   3175,
+   6311,
+   1584,
+   792,
+   6398,
+   3153,
+   25,
+   3184,
+   3179,
+   3185,
+   3188,
+   3189,
+   3177,
+   6347,
+   12638,
+   12639
+  ],
+  "years": "1647–1867",
+  "text": "Mathurin Meunier married Françoise Fafard here in 1647, Louis Guertin married Élisabeth Camus in 1659, Pierre Charron married the fille du roi Catherine Pillard in 1665, Étienne Trudeau married in 1667 and André Jarret de Beauregard married Marguerite Anthiaume at Notre-Dame in 1676. Michel Langevin remarried at Notre-Dame in 1747 and died here in 1757, and Delina LaSalle was born in Montreal in 1867 (her obituary).",
+  "src": [
+   "ng20",
+   "ng13",
+   "ng12",
+   "nf27",
+   "wq18",
+   "wq17",
+   "ng29",
+   "wq14",
+   "wq16",
+   "wq1",
+   "ng4",
+   "wq19",
+   "ttr1951"
+  ]
+ },
+ {
+  "name": "Pointe-aux-Trembles",
+  "sub": "Montréal, Quebec, Canada",
+  "lat": 45.6747,
+  "lng": -73.5062,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6340,
+   3182,
+   3183
+  ],
+  "years": "1682–1687",
+  "text": "Joseph Loisel married Jeanne Langlois at Pointe-aux-Trembles on 7 April 1682, and Louis Guertin dit Le Sabotier died here on 8 December 1687.",
+  "src": [
+   "ng30",
+   "ng13"
+  ]
+ },
+ {
+  "name": "Longue-Pointe",
+  "sub": "Montréal, Quebec, Canada",
+  "lat": 45.579,
+  "lng": -73.5384,
+  "approx": true,
+  "branch": "lasalle",
+  "people": [
+   1596,
+   1597
+  ],
+  "years": "1733",
+  "text": "Joseph Bachand dit Vertefeuille married Angélique Cirier at Longue-Pointe on 14 July 1733.",
+  "src": [
+   "ng33",
+   "ng32"
+  ]
+ },
+ {
+  "name": "Pointe-Claire",
+  "sub": "Montréal, Quebec, Canada",
+  "lat": 45.4567,
+  "lng": -73.8067,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   1597
+  ],
+  "years": "1714",
+  "text": "Marie-Louise-Angélique Cirier was born at Pointe-Claire on 28 July 1714.",
+  "src": [
+   "ng34"
+  ]
+ },
+ {
+  "name": "Lachine",
+  "sub": "Montréal, Quebec, Canada",
+  "lat": 45.4351,
+  "lng": -73.6838,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6390
+  ],
+  "years": "1687",
+  "text": "Jean Beaune dit Lafranchise, a soldier of the Carignan-Salières Regiment, was buried at Lachine on 25 January 1687.",
+  "src": [
+   "ng35",
+   "wq12"
+  ]
+ },
+ {
+  "name": "Saint-François, Île Jésus",
+  "sub": "Laval, Quebec, Canada",
+  "lat": 45.6639,
+  "lng": -73.5839,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6386
+  ],
+  "years": "1715",
+  "text": "Louis Lamoureux died at Saint-François, Île Jésus, on 25 February 1715.",
+  "src": [
+   "ng36"
+  ]
+ },
+ {
+  "name": "Longueuil",
+  "sub": "Montérégie, Quebec, Canada",
+  "lat": 45.5219,
+  "lng": -73.4645,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   794,
+   795
+  ],
+  "years": "1744",
+  "text": "Joachim Tétreau dit Ducharme married Marie-Barbe Trudeau at Longueuil on 13 January 1744.",
+  "src": [
+   "nf33"
+  ]
+ },
+ {
+  "name": "Boucherville",
+  "sub": "Montérégie, Quebec, Canada",
+  "lat": 45.605,
+  "lng": -73.4526,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3192,
+   3193,
+   1592,
+   1593,
+   796
+  ],
+  "years": "1693–1729",
+  "text": "Nicolas Bachand dit Vertefeuille married Anne Lamoureux here on 4 December 1693; Joseph Jarret married Charlotte Pinault here on 21 November 1725, and their son Charles was baptised here in 1729.",
+  "src": [
+   "ng33",
+   "ng6",
+   "nf30"
+  ]
+ },
+ {
+  "name": "Varennes",
+  "sub": "Montérégie, Quebec, Canada",
+  "lat": 45.6835,
+  "lng": -73.4363,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6396,
+   6397,
+   3198,
+   3199,
+   1598,
+   1599,
+   3175,
+   3174,
+   3179,
+   3185
+  ],
+  "years": "1689–1738",
+  "text": "Jacques Lussier bought a habitation at Varennes from René Gaultier de Varennes in 1689, and Catherine Clérice was buried here in 1715; their son Christophe married here in 1696. Marguerite Anthiaume died here in 1699 and Pierre Fontaine dit Bienvenue in 1738.",
+  "src": [
+   "ng39",
+   "wq27",
+   "ng37",
+   "ng26"
+  ]
+ },
+ {
+  "name": "Verchères",
+  "sub": "Montérégie, Quebec, Canada",
+  "lat": 45.7728,
+  "lng": -73.3554,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   98,
+   99,
+   196,
+   197,
+   198,
+   199,
+   392,
+   393,
+   394,
+   395,
+   396,
+   397,
+   786,
+   788,
+   789,
+   3178,
+   3154,
+   3170,
+   3174,
+   3184,
+   3190
+  ],
+  "years": "1692–1860",
+  "text": "Home of the Gosselin line for a century: André Jarret de Beauregard died here in 1692, and Martin Foisy (1729), Jacques Coursolle (1732) and Louis Guertin (1745) died here. Gabriel Gosselin married Marie-Angélique Coursolle at Saint-François-Xavier de Verchères in 1758, François-Siméon Gosselin was baptised here in 1773 and buried here in 1860, and François-Xavier was baptised here in 1802 and married Sophie Langevin here in 1826.",
+  "src": [
+   "lqT1758",
+   "lqBap1773",
+   "lqBur1860",
+   "lqBap1802",
+   "lqMar1826",
+   "nf23",
+   "nf24",
+   "nf28",
+   "nf19",
+   "ng3",
+   "ng12",
+   "ng26",
+   "wq10",
+   "wq14"
+  ]
+ },
+ {
+  "name": "Contrecoeur",
+  "sub": "Montérégie, Quebec, Canada",
+  "lat": 45.8574,
+  "lng": -73.2374,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   1576,
+   787,
+   1574,
+   1575,
+   1584,
+   1585
+  ],
+  "years": "1688–1724",
+  "text": "Louis Chagnon was born here about 1688; Marguerite-Renée Monteil was baptised here on 23 July 1708, and her father René Sabourault dit Monteil died here in 1724. One index places Michel Langevin’s 1714 marriage to Marguerite Guertin here.",
+  "src": [
+   "nf25",
+   "nf20",
+   "nf21",
+   "nf38"
+  ]
+ },
+ {
+  "name": "Saint-Sulpice",
+  "sub": "Lanaudière, Quebec, Canada",
+  "lat": 45.8266,
+  "lng": -73.3581,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   1584,
+   1594,
+   1595
+  ],
+  "years": "c.1693–1729",
+  "text": "Michel Langevin’s 1747 marriage act calls him “of the parish of St Sulpice”, probably this parish rather than Paris; Jean Charron and Madeleine Guertin’s children were baptised at Saint-Sulpice from 1716 to 1729.",
+  "src": [
+   "wq1",
+   "wq3",
+   "ng15"
+  ]
+ },
+ {
+  "name": "Saint-Charles-sur-Richelieu",
+  "sub": "Montérégie, Quebec, Canada",
+  "lat": 45.69,
+  "lng": -73.1858,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   796,
+   797
+  ],
+  "years": "1752",
+  "text": "Charles Jarret dit Beauregard married Marie-Angélique Charron at Saint-Charles-sur-Richelieu on 15 February 1752.",
+  "src": [
+   "nf30",
+   "nf29"
+  ]
+ },
+ {
+  "name": "La Présentation",
+  "sub": "Montérégie, Quebec, Canada",
+  "lat": 45.6656,
+  "lng": -73.0498,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   398
+  ],
+  "years": "1821",
+  "text": "Claude Jarret dit Beauregard was buried at La Présentation on 12 December 1821.",
+  "src": [
+   "nf29"
+  ]
+ },
+ {
+  "name": "Saint-Denis-sur-Richelieu",
+  "sub": "Montérégie, Quebec, Canada",
+  "lat": 45.7861,
+  "lng": -73.1572,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   791
+  ],
+  "years": "1790",
+  "text": "Ursule Lefebvre-Boulanger, wife of Ignace Adam, was buried at Saint-Denis-sur-Richelieu on 16 March 1790 (index; the Adam link is probable).",
+  "src": [
+   "wq8"
+  ]
+ },
+ {
+  "name": "Saint-Césaire",
+  "sub": "Rouville, Quebec, Canada",
+  "lat": 45.41,
+  "lng": -73.0027,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   98,
+   99
+  ],
+  "years": "c.1830s–1840",
+  "text": "François-Xavier Gosselin and Sophie Langevin’s children were baptised at Verchères and Saint-Césaire until 1840, when the family left for Rutland, Vermont.",
+  "src": [
+   "lqCen1850",
+   "wl5"
+  ]
+ },
+ {
+  "name": "Saint-Hyacinthe",
+  "sub": "Montérégie, Quebec, Canada",
+  "lat": 45.6275,
+  "lng": -72.9406,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   48
+  ],
+  "years": "1841",
+  "text": "Possible only: a Flavien Loiselle was baptised at Saint-Hyacinthe on 18 June 1841, son of Laurent-Justinien Loiselle and Marguerite Rémy dit Bellefleur, the best candidate yet for Philip (“Flavin”) Loiselle.",
+  "src": [
+   "wl3"
+  ]
+ },
+ {
+  "name": "Sorel",
+  "sub": "Montérégie, Quebec, Canada",
+  "lat": 46.0435,
+  "lng": -73.1165,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6396
+  ],
+  "years": "1713",
+  "text": "Jacques Lussier was buried at Saint-Pierre de Sorel on 12 June 1713.",
+  "src": [
+   "ng39"
+  ]
+ },
+ {
+  "name": "Combray",
+  "sub": "Calvados, Normandy, France",
+  "lat": 48.9499,
+  "lng": -0.4385,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3136,
+   6272,
+   6273,
+   12544,
+   12545
+  ],
+  "years": "c.1621",
+  "text": "Gabriel Gosselin was born here about 1621–24 (parish of Saint-Martin), son of Nicolas Gosselin and Marguerite Dubréal (Fichier Origine 241847).",
+  "src": [
+   "lqOrigin",
+   "nf7"
+  ]
+ },
+ {
+  "name": "Nancy",
+  "sub": "Lorraine, France",
+  "lat": 48.6937,
+  "lng": 6.1834,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3137,
+   6274,
+   6275,
+   12550
+  ],
+  "years": "1606–1640",
+  "text": "Françoise Lelièvre was baptised at Saint-Sébastien, Nancy, in 1632; her mother Georgette Clément was baptised here in 1606.",
+  "src": [
+   "nf8"
+  ]
+ },
+ {
+  "name": "Laleu",
+  "sub": "La Rochelle, Aunis, France",
+  "lat": 46.1701,
+  "lng": -1.2023,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3138,
+   6276,
+   6277
+  ],
+  "years": "1630",
+  "text": "Jacques Ratté was baptised at Laleu, La Rochelle, on 23 March 1630 (Fichier Origine 360073).",
+  "src": [
+   "nf15"
+  ]
+ },
+ {
+  "name": "La Rochelle",
+  "sub": "Aunis, France",
+  "lat": 46.1597,
+  "lng": -1.1516,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3180,
+   6360,
+   6361,
+   6373,
+   12746,
+   12747,
+   6307,
+   12614,
+   12615,
+   1572,
+   3189
+  ],
+  "years": "1632–1709",
+  "text": "Étienne Trudeau (baptised at Sainte-Marguerite, 1641), Anne Boyer (Notre-Dame-de-Cougnes, 1632) and the fille du roi Catherine Pillard came from La Rochelle; Pierre Coursolle, father of the immigrant Jacques, died here in 1709.",
+  "src": [
+   "ng29",
+   "ng8",
+   "wq17",
+   "nf18",
+   "nf19"
+  ]
+ },
+ {
+  "name": "Dieppe",
+  "sub": "Normandy, France",
+  "lat": 49.9246,
+  "lng": 1.0791,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6278,
+   6279
+  ],
+  "years": "1616–1630",
+  "text": "Abraham Martin dit l’Écossais lived on the rue d’Écosse in Dieppe, where his sons Jean (1616) and Pierre (1630) were baptised at Saint-Jacques.",
+  "src": [
+   "nf16",
+   "wq21"
+  ]
+ },
+ {
+  "name": "Berneval-le-Grand",
+  "sub": "Normandy, France",
+  "lat": 49.9573,
+  "lng": 1.1888,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3140,
+   6280,
+   6281
+  ],
+  "years": "1635",
+  "text": "Nicolas Godbout was baptised here on 18 May 1635 (Fichier Origine 241816).",
+  "src": [
+   "nf12"
+  ]
+ },
+ {
+  "name": "Paris",
+  "sub": "Île-de-France, France",
+  "lat": 48.8566,
+  "lng": 2.3522,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3141,
+   6282,
+   6283,
+   3175,
+   6350,
+   6351,
+   6341,
+   12682,
+   12683,
+   6366,
+   12732,
+   12733,
+   6396,
+   12792,
+   12793,
+   6397,
+   12794,
+   12795,
+   6315,
+   12630,
+   12631,
+   6344,
+   3179,
+   3185
+  ],
+  "years": "17th century",
+  "text": "Many immigrants came from Paris: Marie-Marthe Bourgoin; Marguerite Anthiaume, whose widowed mother lived on the rue du Four in Saint-Sulpice; Élisabeth Camus, daughter of the physician Pierre Le Camus; Honoré Langlois, hatter; Jacques Lussier of Saint-Eustache; the fille du roi Catherine Clérice; and Jeanne-Marguerite Boucault of Saint-Germain.",
+  "src": [
+   "nf13",
+   "wq16",
+   "ng14",
+   "ng31",
+   "ng39",
+   "wq27",
+   "ng21",
+   "ng25"
+  ]
+ },
+ {
+  "name": "Chartres",
+  "sub": "Eure-et-Loir, France",
+  "lat": 48.4439,
+  "lng": 1.4881,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3142,
+   6284,
+   6285
+  ],
+  "years": "17th century",
+  "text": "Jean Lemelin dit Tourangeau came from Chartres; his father Noël Lemelin was a master surgeon.",
+  "src": [
+   "nf14",
+   "wq20"
+  ]
+ },
+ {
+  "name": "La Flotte",
+  "sub": "Île de Ré, France",
+  "lat": 46.1878,
+  "lng": -1.327,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   786
+  ],
+  "years": "1705–1723",
+  "text": "Jacques Coursolle was baptised at La Flotte on 1 December 1705 and came to New France in 1723.",
+  "src": [
+   "nf19",
+   "nf17"
+  ]
+ },
+ {
+  "name": "Lugarde",
+  "sub": "Cantal, France",
+  "lat": 45.2878,
+  "lng": 2.7615,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   1572,
+   3144,
+   3145
+  ],
+  "years": "1673",
+  "text": "Pierre Coursolle, father of the immigrant Jacques, was born at Lugarde on 6 April 1673.",
+  "src": [
+   "nf18",
+   "nf19"
+  ]
+ },
+ {
+  "name": "Saint-Saturnin",
+  "sub": "Cantal, France",
+  "lat": 45.2555,
+  "lng": 2.7947,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   1573,
+   3146,
+   3147
+  ],
+  "years": "1674",
+  "text": "Antoinette Roux, Jacques Coursolle’s mother, was born here in 1674; her father Jean Roux was a coppersmith.",
+  "src": [
+   "nf18",
+   "nf19"
+  ]
+ },
+ {
+  "name": "Saint-Maurice-la-Clouère",
+  "sub": "Vienne, Poitou, France",
+  "lat": 46.3767,
+  "lng": 0.4104,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   1574,
+   3148,
+   3149
+  ],
+  "years": "1676",
+  "text": "René Sabourault dit Monteil was baptised here on 22 March 1676.",
+  "src": [
+   "nf21"
+  ]
+ },
+ {
+  "name": "Channay-sur-Lathan",
+  "sub": "Indre-et-Loire, Touraine, France",
+  "lat": 47.4802,
+  "lng": 0.2644,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3150,
+   6342
+  ],
+  "years": "17th century",
+  "text": "Pierre Chicoine came from Channay-sur-Lathan in Touraine.",
+  "src": [
+   "nf22"
+  ]
+ },
+ {
+  "name": "La Haye-Descartes",
+  "sub": "Indre-et-Loire, Touraine, France",
+  "lat": 46.9741,
+  "lng": 0.6995,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3152,
+   6304,
+   6305
+  ],
+  "years": "1638–1665",
+  "text": "François Chagnon was baptised at Saint-Georges de La Haye on 8 July 1640 and sailed to Québec with the Carignan-Salières Regiment on L’Aigle d’Or in 1665.",
+  "src": [
+   "nf26",
+   "wq13"
+  ]
+ },
+ {
+  "name": "Meaux",
+  "sub": "Seine-et-Marne, France",
+  "lat": 48.9583,
+  "lng": 2.8774,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6306,
+   12612,
+   12613,
+   3188
+  ],
+  "years": "1635",
+  "text": "Pierre Charron was born on 21 October 1635 and baptised in the Protestant temple of Meaux; his father was a master tawer.",
+  "src": [
+   "nf27",
+   "wq18"
+  ]
+ },
+ {
+  "name": "Salagnon",
+  "sub": "Isère, Dauphiné, France",
+  "lat": 45.6671,
+  "lng": 5.3542,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3178,
+   3184
+  ],
+  "years": "1642",
+  "text": "André Jarret de Beauregard was baptised at Salagnon (Saint-Ferréol) on 9 August 1642, born near Vignieu.",
+  "src": [
+   "nf32",
+   "wq14"
+  ]
+ },
+ {
+  "name": "Tessonnière",
+  "sub": "Deux-Sèvres, Poitou, France",
+  "lat": 46.8141,
+  "lng": -0.2145,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3176,
+   6346
+  ],
+  "years": "17th century",
+  "text": "Louis Tétreau came from Tessonnière in Poitou (Fichier Origine 320087).",
+  "src": [
+   "nf35"
+  ]
+ },
+ {
+  "name": "Bossus-lès-Rumigny",
+  "sub": "Ardennes, France",
+  "lat": 49.8385,
+  "lng": 4.2558,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3154,
+   6308,
+   6309
+  ],
+  "years": "1643",
+  "text": "Martin Foisy dit Lafrenière was baptised at Saint-Martin, Bossus-lès-Rumigny, on 29 December 1643 and came to New France in 1661.",
+  "src": [
+   "ng3"
+  ]
+ },
+ {
+  "name": "Courcival",
+  "sub": "Sarthe, France",
+  "lat": 48.2307,
+  "lng": 0.3929,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6310,
+   12620,
+   12621
+  ],
+  "years": "1635",
+  "text": "Jean Baudouin was baptised at Saint-Brice, Courcival, on 27 May 1635 and came to New France in 1658.",
+  "src": [
+   "ng4"
+  ]
+ },
+ {
+  "name": "Jauzé",
+  "sub": "Sarthe, France",
+  "lat": 48.2116,
+  "lng": 0.3767,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6311,
+   12622,
+   12623,
+   3177,
+   6347
+  ],
+  "years": "1638",
+  "text": "Noëlle Landeau was baptised at Saint-Barthélemy, Jauzé, on 2 November 1638.",
+  "src": [
+   "ng4"
+  ]
+ },
+ {
+  "name": "Montaigu",
+  "sub": "Vendée, France",
+  "lat": 46.9762,
+  "lng": -1.3122,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6312,
+   12624,
+   12625
+  ],
+  "years": "17th century",
+  "text": "Isaac Pasquier dit Lavallée came from Saint-Jean de Montaigu (Tanguay) and reached Québec as a Carignan soldier in 1665.",
+  "src": [
+   "ng19",
+   "wq11"
+  ]
+ },
+ {
+  "name": "Le Neubourg",
+  "sub": "Eure, Normandy, France",
+  "lat": 49.1496,
+  "lng": 0.9042,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6314,
+   12628,
+   12629
+  ],
+  "years": "c.1641",
+  "text": "Louis Colombe, born about 1641, came from Le Neubourg (Tanguay).",
+  "src": [
+   "ng21"
+  ]
+ },
+ {
+  "name": "Chantonnay",
+  "sub": "Vendée, France",
+  "lat": 46.6868,
+  "lng": -1.0506,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6316,
+   12632,
+   12633
+  ],
+  "years": "1637",
+  "text": "Charles Allaire was baptised at Saint-Philbert-du-Pont-Charrault (Chantonnay) on 2 August 1637 and came to New France in 1658.",
+  "src": [
+   "ng22"
+  ]
+ },
+ {
+  "name": "Niort",
+  "sub": "Deux-Sèvres, Poitou, France",
+  "lat": 46.3239,
+  "lng": -0.4646,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6317,
+   12634,
+   12635,
+   6394,
+   12788,
+   12789
+  ],
+  "years": "1643–1646",
+  "text": "Jacques Antrade (baptised 1643) and the fille du roi Catherine Fièvre (baptised 1646) were both baptised at Saint-André, Niort.",
+  "src": [
+   "ng22",
+   "ng38"
+  ]
+ },
+ {
+  "name": "La Ferté-Bernard",
+  "sub": "Sarthe, France",
+  "lat": 48.1861,
+  "lng": 0.6555,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6318,
+   12636,
+   12637
+  ],
+  "years": "1643",
+  "text": "Pierre Labbé dit Lacroix was baptised at Notre-Dame-des-Marais on 30 June 1643 and came to Canada as a Carignan soldier.",
+  "src": [
+   "ng23"
+  ]
+ },
+ {
+  "name": "Brie-sous-Matha",
+  "sub": "Charente-Maritime, France",
+  "lat": 45.82,
+  "lng": -0.2492,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3162,
+   3163,
+   6324,
+   6325,
+   6326,
+   6327,
+   1581
+  ],
+  "years": "1640–1669",
+  "text": "Possible line: Michel Maillou (baptised 1641) and Jeanne Mercier (1640) came from Brie-sous-Matha, and their daughter Anne crossed with them in 1669.",
+  "src": [
+   "ng42"
+  ]
+ },
+ {
+  "name": "Daumeray",
+  "sub": "Maine-et-Loire, Anjou, France",
+  "lat": 47.6886,
+  "lng": -0.3564,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6340,
+   12680,
+   12681
+  ],
+  "years": "1625",
+  "text": "Louis Guertin dit Le Sabotier was baptised at Saint-Martin, Daumeray, on 28 June 1625, and was a recruit of 1653 for Montréal.",
+  "src": [
+   "ng13"
+  ]
+ },
+ {
+  "name": "Orléans",
+  "sub": "Loiret, France",
+  "lat": 47.9031,
+  "lng": 1.9085,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3174,
+   6348,
+   6349,
+   12696,
+   12697,
+   12698,
+   12699,
+   6375,
+   12750,
+   12751
+  ],
+  "years": "1651–1668",
+  "text": "Pierre Fontaine dit Bienvenue was baptised at Notre-Dame-de-Recouvrance, Orléans, on 26 February 1668; the fille du roi Marie Grandin came from the diocese of Orléans.",
+  "src": [
+   "ng26",
+   "wq22"
+  ]
+ },
+ {
+  "name": "Decize",
+  "sub": "Nièvre, France",
+  "lat": 46.8284,
+  "lng": 3.4616,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6362,
+   12724,
+   12725
+  ],
+  "years": "1617",
+  "text": "Gilbert Barbier dit Minime was baptised at Saint-Aré, Decize, on 13 January 1617 and came to New France in 1642.",
+  "src": [
+   "ng29"
+  ]
+ },
+ {
+  "name": "Courseulles-sur-Mer",
+  "sub": "Calvados, Normandy, France",
+  "lat": 49.3299,
+  "lng": -0.4567,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6364,
+   12728,
+   12729
+  ],
+  "years": "1618",
+  "text": "Louis Loisel, master locksmith, was baptised at Saint-Germain, Courseulles-sur-Mer, on 2 June 1618 and came to New France in 1647.",
+  "src": [
+   "ng30"
+  ]
+ },
+ {
+  "name": "Châteauvillain",
+  "sub": "Haute-Marne, France",
+  "lat": 48.0362,
+  "lng": 4.9175,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6365,
+   12730,
+   12731
+  ],
+  "years": "1626",
+  "text": "Marguerite Charlot was baptised at Châteauvillain on 12 September 1626.",
+  "src": [
+   "ng30"
+  ]
+ },
+ {
+  "name": "Le Lude",
+  "sub": "Sarthe, France",
+  "lat": 47.6463,
+  "lng": 0.1577,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6367,
+   12734,
+   12735
+  ],
+  "years": "1643",
+  "text": "Marie Pontonnier was baptised at Saint-Vincent, Le Lude, on 22 January 1643 and came to New France in 1656.",
+  "src": [
+   "ng31"
+  ]
+ },
+ {
+  "name": "Le Mans",
+  "sub": "Sarthe, France",
+  "lat": 48.0074,
+  "lng": 0.1968,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6372,
+   12744,
+   12745
+  ],
+  "years": "1625",
+  "text": "Pierre Pinot dit Laperle was baptised at Saint-Ouen-des-Fossés, Le Mans, on 20 November 1625.",
+  "src": [
+   "ng8"
+  ]
+ },
+ {
+  "name": "Blanzay",
+  "sub": "Vienne, Poitou, France",
+  "lat": 46.202,
+  "lng": 0.2552,
+  "approx": true,
+  "branch": "lasalle",
+  "people": [
+   6374,
+   12748,
+   12749
+  ],
+  "years": "c.1650",
+  "text": "Jean Baudet came from “Blanzais” in the diocese of Poitiers, probably Blanzay.",
+  "src": [
+   "ng9",
+   "wq26"
+  ]
+ },
+ {
+  "name": "Saint-Cloud",
+  "sub": "Hauts-de-Seine, France",
+  "lat": 48.8437,
+  "lng": 2.2193,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3192,
+   6384,
+   6385
+  ],
+  "years": "17th century",
+  "text": "Nicolas Bachand dit Vertefeuille came from Saint-Cloud in the diocese of Paris (Tanguay).",
+  "src": [
+   "ng33"
+  ]
+ },
+ {
+  "name": "Argenteuil",
+  "sub": "Val-d’Oise, France",
+  "lat": 48.9479,
+  "lng": 2.2482,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   3194,
+   6388,
+   6389
+  ],
+  "years": "1681",
+  "text": "Martin Cirier was baptised at Saint-Denis, Argenteuil, on 16 November 1681 and came to New France in 1703.",
+  "src": [
+   "ng34"
+  ]
+ },
+ {
+  "name": "Bellenaves",
+  "sub": "Allier, France",
+  "lat": 46.1992,
+  "lng": 3.0782,
+  "approx": true,
+  "branch": "lasalle",
+  "people": [
+   6390,
+   12780,
+   12781
+  ],
+  "years": "c.1633",
+  "text": "Jean Beaune dit Lafranchise came from “St-Claude de Bellanaue” in the diocese of Bourges, probably Bellenaves.",
+  "src": [
+   "ng35",
+   "wq12"
+  ]
+ },
+ {
+  "name": "Agen",
+  "sub": "Lot-et-Garonne, France",
+  "lat": 44.2016,
+  "lng": 0.6176,
+  "approx": true,
+  "branch": "lasalle",
+  "people": [
+   3196,
+   6392,
+   6393
+  ],
+  "years": "c.1659",
+  "text": "Pierre Gipoulon came from “Lorinque” in the diocese of Agen (Tanguay); the exact village is not identified.",
+  "src": [
+   "ng38"
+  ]
+ },
+ {
+  "name": "Poitiers",
+  "sub": "Vienne, Poitou, France",
+  "lat": 46.5803,
+  "lng": 0.3402,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6395,
+   12790,
+   12791
+  ],
+  "years": "1649",
+  "text": "The fille du roi Marie Bouard was baptised at Saint-Savin, Poitiers, on 22 February 1649.",
+  "src": [
+   "ng38"
+  ]
+ },
+ {
+  "name": "Meschers-sur-Gironde",
+  "sub": "Charente-Maritime, Saintonge, France",
+  "lat": 45.5581,
+  "lng": -0.9539,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   6398,
+   12796,
+   12797,
+   25592,
+   25593,
+   25594,
+   25595
+  ],
+  "years": "1649",
+  "text": "Jean Gautier, born in 1649 to a Protestant family of Meschers in Saintonge, came to New France as an engagé in 1665.",
+  "src": [
+   "ng39",
+   "wq19"
+  ]
+ },
+ {
+  "name": "Clermont-Créans",
+  "sub": "Sarthe, France",
+  "lat": 47.7185,
+  "lng": -0.0169,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   12626,
+   25252,
+   25253,
+   12638
+  ],
+  "years": "1605–1644",
+  "text": "Mathurin Meunier was baptised at Saint-Lambert, Clermont-Créans, on 22 April 1619, and went to Montréal as an engagé in 1644.",
+  "src": [
+   "ng20"
+  ]
+ },
+ {
+  "name": "Argences",
+  "sub": "Calvados, Normandy, France",
+  "lat": 49.127,
+  "lng": -0.1641,
+  "approx": false,
+  "branch": "lasalle",
+  "people": [
+   12627,
+   25254,
+   25255,
+   12639
+  ],
+  "years": "c.1624",
+  "text": "Françoise Fafard came from Saint-Jean-Baptiste, Argences, in Normandy.",
+  "src": [
+   "ng20"
+  ]
+ }
+],
   journeys: [
-    { from: "Creggan Bane Glebe", to: "Inwood", branch: "begley", label: "Agnes Begley emigrates" },
-    { from: "Missouri", to: "Yonkers & Crestwood", branch: "lasalle", label: "Paul LaSalle comes east" }
-  ],
+ {
+  "from": "Combray",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Gabriel Gosselin crosses to New France; marries at Québec",
+  "year": "by 1653"
+ },
+ {
+  "from": "Nancy",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Françoise Lelièvre crosses to New France; marries Gabriel Gosselin",
+  "year": "by 1653"
+ },
+ {
+  "from": "Dieppe",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Abraham Martin, one of Québec’s first settlers",
+  "year": "1619"
+ },
+ {
+  "from": "Laleu",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Jacques Ratté settles on the Île d’Orléans",
+  "year": "by 1683"
+ },
+ {
+  "from": "Berneval-le-Grand",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Nicolas Godbout",
+  "year": "by 1667"
+ },
+ {
+  "from": "Paris",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Marie-Marthe Bourgoin, Jacques Lussier, Jeanne-Marguerite Boucault and the fille du roi Catherine Clérice",
+  "year": "1660s–1671"
+ },
+ {
+  "from": "Paris",
+  "to": "Montréal",
+  "branch": "lasalle",
+  "label": "Élisabeth Camus (m. 1659), Marguerite Anthiaume (m. 1676) and Honoré Langlois",
+  "year": "1659–1676"
+ },
+ {
+  "from": "Chartres",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Jean Lemelin dit Tourangeau",
+  "year": "by 1668"
+ },
+ {
+  "from": "La Flotte",
+  "to": "Verchères",
+  "branch": "lasalle",
+  "label": "Jacques Coursolle arrives in 1723",
+  "year": "1723"
+ },
+ {
+  "from": "Lugarde",
+  "to": "La Rochelle",
+  "branch": "lasalle",
+  "label": "Pierre Coursolle moves from Cantal to La Rochelle",
+  "year": "by 1705"
+ },
+ {
+  "from": "Saint-Maurice-la-Clouère",
+  "to": "Contrecoeur",
+  "branch": "lasalle",
+  "label": "René Sabourault dit Monteil",
+  "year": "by 1708"
+ },
+ {
+  "from": "Channay-sur-Lathan",
+  "to": "Montréal",
+  "branch": "lasalle",
+  "label": "Pierre Chicoine",
+  "year": "by 1672"
+ },
+ {
+  "from": "La Haye-Descartes",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "François Chagnon, Carignan-Salières Regiment, on L’Aigle d’Or",
+  "year": "1665"
+ },
+ {
+  "from": "Meaux",
+  "to": "Montréal",
+  "branch": "lasalle",
+  "label": "Pierre Charron, indentured worker",
+  "year": "1662"
+ },
+ {
+  "from": "La Rochelle",
+  "to": "Montréal",
+  "branch": "lasalle",
+  "label": "Catherine Pillard, fille du roi (m. 1665) and Étienne Trudeau, carpenter (arr. 1659)",
+  "year": "1659–1665"
+ },
+ {
+  "from": "La Rochelle",
+  "to": "Trois-Rivières",
+  "branch": "lasalle",
+  "label": "Anne Boyer marries Pierre Pinot",
+  "year": "by 1658"
+ },
+ {
+  "from": "Salagnon",
+  "to": "Montréal",
+  "branch": "lasalle",
+  "label": "André Jarret de Beauregard, Carignan officer (1665); marries at Montréal 1676",
+  "year": "1665"
+ },
+ {
+  "from": "Bossus-lès-Rumigny",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Martin Foisy dit Lafrenière",
+  "year": "1661"
+ },
+ {
+  "from": "Courcival",
+  "to": "Trois-Rivières",
+  "branch": "lasalle",
+  "label": "Jean Baudouin",
+  "year": "1658"
+ },
+ {
+  "from": "Jauzé",
+  "to": "Trois-Rivières",
+  "branch": "lasalle",
+  "label": "Noëlle Landeau marries Jean Baudouin",
+  "year": "by 1659"
+ },
+ {
+  "from": "Tessonnière",
+  "to": "Trois-Rivières",
+  "branch": "lasalle",
+  "label": "Louis Tétreau marries Noëlle Landeau",
+  "year": "by 1663"
+ },
+ {
+  "from": "Montaigu",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Isaac Pasquier dit Lavallée, Carignan soldier, on L’Aigle d’Or",
+  "year": "1665"
+ },
+ {
+  "from": "Le Neubourg",
+  "to": "Saint-Laurent, Île d’Orléans",
+  "branch": "lasalle",
+  "label": "Louis Colombe",
+  "year": "by 1677"
+ },
+ {
+  "from": "Chantonnay",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Charles Allaire",
+  "year": "1658"
+ },
+ {
+  "from": "Niort",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Catherine Fièvre, fille du roi (m. 1663), and Jacques Antrade (m. 1668)",
+  "year": "1663–1668"
+ },
+ {
+  "from": "Poitiers",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Marie Bouard, fille du roi",
+  "year": "by 1668"
+ },
+ {
+  "from": "La Ferté-Bernard",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Pierre Labbé dit Lacroix, Carignan soldier",
+  "year": "1665"
+ },
+ {
+  "from": "Brie-sous-Matha",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Michel Maillou and Jeanne Mercier with daughter Anne (possible line)",
+  "year": "1669"
+ },
+ {
+  "from": "Daumeray",
+  "to": "Montréal",
+  "branch": "lasalle",
+  "label": "Louis Guertin dit Le Sabotier, recruit of 1653",
+  "year": "1653"
+ },
+ {
+  "from": "Orléans",
+  "to": "Verchères",
+  "branch": "lasalle",
+  "label": "Pierre Fontaine dit Bienvenue, marine corporal; marries at Verchères 1692",
+  "year": "by 1692"
+ },
+ {
+  "from": "Orléans",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Marie Grandin, fille du roi",
+  "year": "1670"
+ },
+ {
+  "from": "Decize",
+  "to": "Montréal",
+  "branch": "lasalle",
+  "label": "Gilbert Barbier dit Minime",
+  "year": "1642"
+ },
+ {
+  "from": "Courseulles-sur-Mer",
+  "to": "Montréal",
+  "branch": "lasalle",
+  "label": "Louis Loisel, master locksmith",
+  "year": "1647"
+ },
+ {
+  "from": "Châteauvillain",
+  "to": "Montréal",
+  "branch": "lasalle",
+  "label": "Marguerite Charlot",
+  "year": "by 1654"
+ },
+ {
+  "from": "Le Lude",
+  "to": "Montréal",
+  "branch": "lasalle",
+  "label": "Marie Pontonnier",
+  "year": "1656"
+ },
+ {
+  "from": "Le Mans",
+  "to": "Trois-Rivières",
+  "branch": "lasalle",
+  "label": "Pierre Pinot dit Laperle",
+  "year": "by 1658"
+ },
+ {
+  "from": "Blanzay",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Jean Baudet, on Le Noir de Hollande",
+  "year": "1664"
+ },
+ {
+  "from": "Saint-Cloud",
+  "to": "Boucherville",
+  "branch": "lasalle",
+  "label": "Nicolas Bachand dit Vertefeuille",
+  "year": "by 1693"
+ },
+ {
+  "from": "Argenteuil",
+  "to": "Détroit",
+  "branch": "lasalle",
+  "label": "Martin Cirier; marries at Détroit 1710",
+  "year": "1703"
+ },
+ {
+  "from": "Bellenaves",
+  "to": "Québec",
+  "branch": "lasalle",
+  "label": "Jean Beaune dit Lafranchise, Carignan soldier",
+  "year": "1665"
+ },
+ {
+  "from": "Agen",
+  "to": "Grondines",
+  "branch": "lasalle",
+  "label": "Pierre Gipoulon",
+  "year": "before 1754"
+ },
+ {
+  "from": "Meschers-sur-Gironde",
+  "to": "Trois-Rivières",
+  "branch": "lasalle",
+  "label": "Jean Gautier, engagé (1665); marries at Trois-Rivières 1671",
+  "year": "1665"
+ },
+ {
+  "from": "Clermont-Créans",
+  "to": "Montréal",
+  "branch": "lasalle",
+  "label": "Mathurin Meunier, engagé",
+  "year": "1644"
+ },
+ {
+  "from": "Argences",
+  "to": "Montréal",
+  "branch": "lasalle",
+  "label": "Françoise Fafard marries Mathurin Meunier",
+  "year": "by 1647"
+ },
+ {
+  "from": "Saint-Césaire",
+  "to": "Rutland",
+  "branch": "lasalle",
+  "label": "François-Xavier Gosselin and Sophie Langevin move to Vermont",
+  "year": "c.1840–44"
+ },
+ {
+  "from": "Saint-Hyacinthe",
+  "to": "Rutland",
+  "branch": "lasalle",
+  "label": "Philip (Flavien?) Loiselle, possible origin",
+  "year": "by 1862"
+ },
+ {
+  "from": "Montréal",
+  "to": "Troy",
+  "branch": "lasalle",
+  "label": "Delina comes to the United States",
+  "year": "1879"
+ },
+ {
+  "from": "Pittsford",
+  "to": "Port Chester",
+  "branch": "lasalle",
+  "label": "George LaSalle and the widowed Maria move to New York",
+  "year": "by 1886–96"
+ },
+ {
+  "from": "Port Chester",
+  "to": "Cohoes",
+  "branch": "lasalle",
+  "label": "George and Delina; Philip born at Cohoes 1891",
+  "year": "by 1891"
+ },
+ {
+  "from": "Port Chester",
+  "to": "Dover",
+  "branch": "lasalle",
+  "label": "George and Philip",
+  "year": "by 1910"
+ },
+ {
+  "from": "Potsdam",
+  "to": "Troy",
+  "branch": "lasalle",
+  "label": "Mary Mae Keefe marries Philip J. LaSalle",
+  "year": "1913"
+ },
+ {
+  "from": "Troy",
+  "to": "Kansas City",
+  "branch": "lasalle",
+  "label": "Philip and Mary LaSalle follow his engineering work",
+  "year": "by 1920"
+ },
+ {
+  "from": "Kansas City",
+  "to": "Ohio",
+  "branch": "lasalle",
+  "label": "Philip Jr. born in Ohio",
+  "year": "1921"
+ },
+ {
+  "from": "Ohio",
+  "to": "Kansas City",
+  "branch": "lasalle",
+  "label": "Paul born in Kansas City",
+  "year": "by 1923"
+ },
+ {
+  "from": "Kansas City",
+  "to": "Yonkers",
+  "branch": "lasalle",
+  "label": "The LaSalles settle in Yonkers",
+  "year": "c.1929"
+ },
+ {
+  "from": "Yonkers",
+  "to": "Austin Dam",
+  "branch": "lasalle",
+  "label": "Philip and his son Phillip in Austin",
+  "year": "1939–40"
+ },
+ {
+  "from": "Ipswich",
+  "to": "Potsdam",
+  "branch": "lasalle",
+  "label": "Andrew and Mary Keefe move to northern New York",
+  "year": "c.1868"
+ },
+ {
+  "from": "Lansingburgh",
+  "to": "Canton",
+  "branch": "lasalle",
+  "label": "Ellen Grady and her children (possible 1860 household)",
+  "year": "by 1870"
+ },
+ {
+  "from": "Canton",
+  "to": "Potsdam",
+  "branch": "lasalle",
+  "label": "Mary Grady marries Edward Keefe",
+  "year": "c.1886–87"
+ },
+ {
+  "from": "Castlerea",
+  "to": "Schaghticoke",
+  "branch": "kent",
+  "label": "The Kents arrive from Ireland (Castlerea possible)",
+  "year": "c.1850"
+ },
+ {
+  "from": "Schaghticoke",
+  "to": "Easton",
+  "branch": "kent",
+  "label": "John Kent Jr., shoemaker",
+  "year": "by 1860"
+ },
+ {
+  "from": "Easton",
+  "to": "Hoosick Falls",
+  "branch": "kent",
+  "label": "John and Mary Kent",
+  "year": "by 1865"
+ },
+ {
+  "from": "Schaghticoke",
+  "to": "White Creek",
+  "branch": "kent",
+  "label": "John Kent Sr. and Margaret",
+  "year": "by 1860"
+ },
+ {
+  "from": "Hoosick Falls",
+  "to": "Washington Heights",
+  "branch": "kent",
+  "label": "Patrick and Minnie Kent move to Manhattan",
+  "year": "1890s"
+ },
+ {
+  "from": "Cliff Street",
+  "to": "Newark",
+  "branch": "kent",
+  "label": "James Purfield",
+  "year": "1860–63"
+ },
+ {
+  "from": "Newark",
+  "to": "Jersey City",
+  "branch": "kent",
+  "label": "The Purfields",
+  "year": "by 1876"
+ },
+ {
+  "from": "Tramore",
+  "to": "Bayonne",
+  "branch": "kent",
+  "label": "Mary O’Brien marries Richard Dunn at Bayonne",
+  "year": "c.1873"
+ },
+ {
+  "from": "Bayonne",
+  "to": "Hastings-on-Hudson",
+  "branch": "kent",
+  "label": "Richard and Mary Dunn settle at Hastings",
+  "year": "c.1874"
+ },
+ {
+  "from": "Hastings-on-Hudson",
+  "to": "Washington Heights",
+  "branch": "kent",
+  "label": "Helen G. Dunn marries Albert Ladick",
+  "year": "c.1900"
+ },
+ {
+  "from": "Washington Heights",
+  "to": "Amityville",
+  "branch": "kent",
+  "label": "The Ladicks move to Long Island",
+  "year": "by 1926"
+ },
+ {
+  "from": "Washington Heights",
+  "to": "McLean Avenue, Yonkers",
+  "branch": "kent",
+  "label": "Dr. Francis E. Kent moves his practice to Yonkers",
+  "year": "by 1938"
+ },
+ {
+  "from": "Knocknagashel West",
+  "to": "Ellis Island",
+  "branch": "roche",
+  "label": "Mary O’Connell sails on the Centennial State",
+  "year": "1922"
+ },
+ {
+  "from": "Ballynahown",
+  "to": "Ellis Island",
+  "branch": "roche",
+  "label": "Patrick Roche sails on the Cedric to join his uncle",
+  "year": "1926"
+ },
+ {
+  "from": "Creggan Bane Glebe",
+  "to": "Croton Falls",
+  "branch": "begley",
+  "label": "Agnes Begley emigrates (Social Security card, New York, 1952); later of Croton Falls",
+  "year": "c.1950–52"
+ }
+],
 
   stories: [
  {

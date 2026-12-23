@@ -335,6 +335,15 @@ footer b{color:#e6dcc8;font-family:var(--serif);font-weight:500;font-size:18px}
 .lbpages button.on,.lbpages button:hover{opacity:1}
 .lbpages img{width:64px;height:48px;object-fit:cover;border-radius:6px;display:block;margin-bottom:3px;border:2px solid transparent}
 .lbpages button.on img{border-color:#fff}
+.mjump{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--muted);margin:-6px 0 14px}
+.mjump button{all:unset;cursor:pointer;padding:4px 11px;border-radius:99px;border:1px solid var(--line);color:var(--ink2);background:var(--card)}
+.mjump button:hover{background:var(--paper2)}
+.pcard .pppl,.mpop .pppl{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.pppl button{all:unset;cursor:pointer;font-size:12px;padding:3px 9px;border-radius:99px;background:var(--paper2);color:var(--ink2)}
+.pppl button:hover{background:var(--c,#444);color:#fff}
+.mpop .t{font:500 17px var(--serif)} .mpop .s{color:#777;font-size:12px;margin:2px 0 6px} .mpop p{margin:0 0 4px;font-size:13px;line-height:1.45}
+.mpop .r{margin-top:8px;display:flex;flex-direction:column;gap:3px}
+.mpop .r button{all:unset;cursor:pointer;font-size:12px;color:#2c4f80;text-decoration:underline;text-underline-offset:2px}
 </style>
 </head>
 <body>
@@ -445,7 +454,13 @@ footer b{color:#e6dcc8;font-family:var(--serif);font-weight:500;font-size:18px}
 
 <section id="places">
   <div class="wrap">
-    <div class="shead"><div><span class="kicker">Places</span><h2>Where they lived</h2></div><p>Click a place to fly to it. Dashed lines are the journeys to New York.</p></div>
+    <div class="shead"><div><span class="kicker">Places</span><h2>Where they lived</h2></div><p>Every place the records put an ancestor, from French parishes in the 1600s to the Bronx. Dashed lines are journeys. Click a dot or a place for its story, the people there and the records.</p></div>
+    <div class="dirbar">
+      <input id="mq" type="search" placeholder="Search places or people…" aria-label="Search places">
+      <div class="chips" id="mlines"></div>
+      <span class="dircount" id="mcount"></span>
+    </div>
+    <div class="mjump" id="mjump">Jump to: <button data-v="47.5,1.5,6">France</button><button data-v="46.4,-72.6,7">Québec</button><button data-v="54.1,-7.6,7">Ireland</button><button data-v="42.3,-74.2,7">New York</button><button data-v="40.84,-73.9,11">New York City</button></div>
     <div class="mapbox"><div id="map"></div><div class="plist" id="plist"></div></div>
   </div>
 </section>
@@ -891,25 +906,50 @@ function timeline(){
 }
 
 /* map */
+let ML="all", MQ="", MJ=true, MAP=null, MK=[], MLINES=[];
+function placeCard(p,i){ const ppl=(p.people||[]).filter(n=>P[n]&&!dupOf(P[n])).slice(0,6);
+  return `<div class="pcard" data-i="${i}" style="--c:${(BR[p.branch]||BR.root).hex}"><small>${esc(p.sub)}${p.years?` · ${esc(p.years)}`:""}${p.approx?" · approximate":""}</small><b>${esc(p.name)}</b><p>${esc(p.text)}</p>${ppl.length?`<div class="pppl">${ppl.map(n=>`<button data-go="${n}">${esc(cleanName(P[n].name))}</button>`).join("")}</div>`:""}</div>`; }
+function mapFilter(){
+  const PL=F.places, q=MQ.toLowerCase();
+  const ok=p=>(ML==="all"||p.branch===ML)&&(!q||(p.name+" "+p.sub+" "+p.text+" "+(p.people||[]).map(n=>P[n]?cleanName(P[n].name):"").join(" ")).toLowerCase().includes(q));
+  const vis=PL.map((p,i)=>[p,i]).filter(([p])=>ok(p));
+  $("#plist").innerHTML = vis.map(([p,i])=>placeCard(p,i)).join("") || `<div style="color:var(--muted)">No places match.</div>`;
+  $("#mcount").textContent = `${vis.length} places`;
+  $$("#plist .pcard").forEach(c=>c.addEventListener("click",e=>{ if(e.target.closest("[data-go]")) return; const i=+c.dataset.i, p=PL[i]; if(MAP){ MAP.flyTo([p.lat,p.lng], p.approx?6:11, {duration:1.2}); MK[i].openPopup(); } }));
+  $$("#plist [data-go]").forEach(b=>b.addEventListener("click",()=>select(+b.dataset.go,{open:true})));
+  if(!MAP) return;
+  MK.forEach((m,i)=>{ const on=ok(PL[i]); if(on&&!MAP.hasLayer(m)) m.addTo(MAP); if(!on&&MAP.hasLayer(m)) m.remove(); });
+  MLINES.forEach(([l,j])=>{ const on=MJ&&(ML==="all"||j.branch===ML); if(on&&!MAP.hasLayer(l)) l.addTo(MAP); if(!on&&MAP.hasLayer(l)) l.remove(); });
+}
 function map(){
   const PL = F.places;
-  $("#plist").innerHTML = PL.map((p,i)=>`<div class="pcard" data-i="${i}" style="--c:${(BR[p.branch]||BR.root).hex}"><small>${esc(p.sub)}</small><b>${esc(p.name)}</b><p>${esc(p.text)}</p></div>`).join("");
-  if(!window.L){ $("#map").innerHTML='<div style="padding:30px;color:#666">The map needs an internet connection.</div>'; return; }
-  const m = L.map("map",{scrollWheelZoom:false});
-  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{attribution:"Tiles &copy; Esri",maxZoom:16}).addTo(m);
-  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,opacity:.9}).addTo(m);
-  const by={}, mk=[];
+  $("#mlines").innerHTML = ["all","roche","begley","lasalle","kent"].map(b=>`<button class="chip ${b==="all"?"on":""}" data-b="${b}">${b==="all"?"All lines":`<i style="background:${BR[b].hex}"></i>${BR[b].name}`}</button>`).join("") + `<button class="chip on" id="mjour">Journeys</button>`;
+  $$("#mlines [data-b]").forEach(c=>c.addEventListener("click",()=>{ ML=c.dataset.b; $$("#mlines [data-b]").forEach(x=>x.classList.toggle("on",x===c)); mapFilter(); mapFit(); }));
+  $("#mjour").addEventListener("click",()=>{ MJ=!MJ; $("#mjour").classList.toggle("on",MJ); mapFilter(); });
+  $("#mq").addEventListener("input",()=>{ MQ=$("#mq").value.trim(); mapFilter(); });
+  $$("#mjump button").forEach(b=>b.addEventListener("click",()=>{ if(MAP){ const [la,ln,z]=b.dataset.v.split(",").map(Number); MAP.flyTo([la,ln],z,{duration:1.2}); } }));
+  if(!window.L){ $("#map").innerHTML='<div style="padding:30px;color:#666">The map needs an internet connection.</div>'; mapFilter(); return; }
+  MAP = L.map("map",{scrollWheelZoom:false, worldCopyJump:true});
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{attribution:"Tiles &copy; Esri",maxZoom:16}).addTo(MAP);
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,opacity:.9}).addTo(MAP);
+  const by={};
   PL.forEach((p,i)=>{ by[p.name]=p;
-    const c=L.circleMarker([p.lat,p.lng],{radius:p.approx?14:8,color:"#fff",weight:2,fillColor:(BR[p.branch]||BR.root).hex,fillOpacity:p.approx?.45:.95}).addTo(m)
-      .bindPopup(`<b style="font-family:Fraunces,Georgia,serif;font-size:16px">${esc(p.name)}</b><br><span style="color:#777">${esc(p.sub)}</span><br>${esc(p.text)}`);
-    c.bindTooltip(p.name,{direction:"top"}); mk.push(c); });
+    const ppl=(p.people||[]).filter(n=>P[n]&&!dupOf(P[n])).slice(0,8);
+    const recs=(p.src||[]).filter(k=>S[k]).slice(0,6);
+    const pop=document.createElement("div"); pop.className="mpop";
+    pop.innerHTML=`<b class="t">${esc(p.name)}</b><div class="s">${esc(p.sub)}${p.years?` · ${esc(p.years)}`:""}</div><p>${esc(p.text)}</p>${ppl.length?`<div class="pppl">${ppl.map(n=>`<button data-go="${n}">${esc(cleanName(P[n].name))}</button>`).join("")}</div>`:""}${recs.length?`<div class="r">${recs.map(k=>`<button data-src="${k}">${esc(S[k].year)} · ${esc(S[k].title)}</button>`).join("")}</div>`:""}`;
+    pop.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>select(+b.dataset.go,{open:true})));
+    pop.querySelectorAll("[data-src]").forEach(b=>b.addEventListener("click",()=>openSrc(b.dataset.src)));
+    const c=L.circleMarker([p.lat,p.lng],{radius:p.approx?12:7,color:"#fff",weight:2,fillColor:(BR[p.branch]||BR.root).hex,fillOpacity:p.approx?.4:.95}).addTo(MAP).bindPopup(pop,{maxWidth:320});
+    c.bindTooltip(p.name,{direction:"top"}); MK.push(c); });
   (F.journeys||[]).forEach(j=>{ const a=by[j.from], b=by[j.to]; if(!a||!b) return;
-    const pts=[], dx=b.lng-a.lng, dy=b.lat-a.lat, len=Math.hypot(dx,dy);
-    for(let t=0;t<=1.0001;t+=.02){ const bow=Math.sin(Math.PI*t)*len*.18; pts.push([a.lat+dy*t+(dx/len)*bow, a.lng+dx*t-(dy/len)*bow*.4]); }
-    L.polyline(pts,{color:(BR[j.branch]||BR.root).hex,weight:3,opacity:.8,dashArray:"7 7"}).addTo(m).bindTooltip(j.label,{sticky:true}); });
-  m.fitBounds(L.latLngBounds(PL.map(p=>[p.lat,p.lng])).pad(.15));
-  $$(".pcard").forEach(c=>c.addEventListener("click",()=>{ const p=PL[c.dataset.i]; m.flyTo([p.lat,p.lng], p.approx?6:12, {duration:1.4}); mk[c.dataset.i].openPopup(); }));
+    const pts=[], dx=b.lng-a.lng, dy=b.lat-a.lat, len=Math.hypot(dx,dy)||1;
+    for(let t=0;t<=1.0001;t+=.02){ const bow=Math.sin(Math.PI*t)*len*.15; pts.push([a.lat+dy*t+(dx/len)*bow, a.lng+dx*t-(dy/len)*bow*.4]); }
+    const l=L.polyline(pts,{color:(BR[j.branch]||BR.root).hex,weight:2.2,opacity:.65,dashArray:"6 6"}).addTo(MAP).bindTooltip(`${esc(j.label)}${j.year?" · "+esc(j.year):""}`,{sticky:true});
+    MLINES.push([l,j]); });
+  mapFit(); mapFilter();
 }
+function mapFit(){ if(!MAP) return; const pts=F.places.filter(p=>(ML==="all"||p.branch===ML)&&p.lng>-100&&p.lng<30).map(p=>[p.lat,p.lng]); if(pts.length) MAP.fitBounds(L.latLngBounds(pts).pad(.12)); }
 
 /* records */
 let GL="all", GK="All", GSHOW=48;
