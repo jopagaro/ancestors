@@ -357,47 +357,64 @@ footer b{color:#e6dcc8;font-family:var(--serif);font-weight:500;font-size:18px}
 .pzc .sppl{display:flex;flex-wrap:wrap;gap:6px}
 .pzc .sppl button{all:unset;cursor:pointer;font-size:12.5px;padding:4px 10px;border-radius:99px;background:var(--paper2);color:var(--ink2)}
 .pzc .sppl button:hover{background:var(--c);color:#fff}
-.badge.doc{background:#1f3b2f;color:#fff}
+.badge.documented{background:#1f3b2f;color:#fff}
 #btree .bdoc{font:600 11px var(--sans)}
 </style>
+<link rel="stylesheet" href="archive.css">
 </head>
 <body>
 
-<nav><div class="wrap">
-  <a class="brand" href="#top">JohnPaul’s Ancestors</a>
-  <div class="links">
-    <a class="l" href="#explore">Fan</a><a class="l" href="#bigtree">Whole tree</a><a class="l" href="#people">Everyone</a><a class="l" href="#highlights">Highlights</a><a class="l" href="#stories">Stories</a><a class="l" href="#howweknow">How we know</a><a class="l" href="#timeline">Timeline</a><a class="l" href="#places">Places</a><a class="l" href="#records">Records</a><a class="l" href="#remember">Remember</a><a class="l" href="#next">Next</a>
+<a class="skip" href="#explore">Skip to the family tree</a>
+<nav aria-label="Main"><div class="wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 42 44" width="37" height="39" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true">
+    <path d="M21 36V11m-7 28q7-2 7-9 0 7 7 9M21 24Q9 23 7 13m14 17q12-3 14-16M21 17l8-7m-8 19L9 27"/>
+    <g fill="currentColor" stroke="none"><path id="leaf" d="M21 12Q13 7 21 1q7 6 0 11"/><use href="#leaf" transform="translate(-11 -2) rotate(-48 21 12)"/><use href="#leaf" transform="translate(8 -1) rotate(40 21 12)"/><use href="#leaf" transform="translate(14 4) rotate(37 21 12)"/><use href="#leaf" transform="translate(-14 5) rotate(-36 21 12)"/><use href="#leaf" transform="translate(-5 8) rotate(-18 21 12)"/><use href="#leaf" transform="translate(6 10) rotate(20 21 12)"/><use href="#leaf" transform="translate(-10 15) rotate(-74 21 12)"/><use href="#leaf" transform="translate(9 17) rotate(72 21 12)"/></g>
+  </svg>JohnPaul’s Ancestors</a>
+  <div class="links" id="mainlinks">
+    <a class="l" href="#top">Home</a><a class="l" href="#explore">Tree</a><a class="l" href="#people">People</a><a class="l" href="#stories">Stories</a><a class="l" href="#places">Map</a><a class="l" href="#records">Records</a>
+    <details id="moreMenu"><summary>More</summary><div>
+      <a href="#bigtree">Whole tree</a><a href="#timeline">Timeline</a><a href="#highlights">Highlights</a><a href="#howweknow">How we know</a><a href="#remember">Remember them</a><a href="#next">Open questions</a>
+    </div></details>
   </div>
   <div class="search">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input id="q" type="search" placeholder="Find an ancestor…" autocomplete="off" aria-label="Find an ancestor">
+    <input id="q" type="search" placeholder="Find a person" autocomplete="off" aria-label="Find an ancestor" aria-controls="qres">
     <div class="results" id="qres"></div>
   </div>
+  <button id="menu" aria-expanded="false" aria-controls="mainlinks" aria-label="Menu"><svg width="24" height="20" viewBox="0 0 24 20" aria-hidden="true"><path d="M1 3H23M1 10H23M1 17H23" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
 </div></nav>
-
+<main id="main">
 <header class="hero" id="top">
-  <svg class="topo" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#e8c77d" stroke-width="1" id="topo"></g></svg>
-  <div class="wrap">
-    <div class="eyebrow" id="sub"></div>
-    <h1>Four roads<br>to <em>JohnPaul</em></h1>
-    <p class="lede">A shepherd in Limerick, Kerry farmers, a farm in south Armagh bought outright, and French settlers who sailed to Québec in the 1600s. Four families, traced back as far as the records go, with every fact linked to its source.</p>
-    <div class="collage" id="collage" aria-hidden="true"></div>
-    <div class="stats" id="stats"></div>
-    <div class="lines" id="lines"></div>
+  <div class="wrap cover">
+    <div class="intro"><div class="eyebrow">The family archive</div>
+    <h1>Four families,<br><em>one tree.</em></h1>
+    <p class="lede">Follow the Roche, Begley, LaSalle and Kent families from Ireland, France and Québec to New York.</p>
+    <div class="actions"><a href="#explore">Explore the tree <span>→</span></a><a href="#stories">Read the stories</a></div></div>
+    <div class="exhibit">
+      <button class="artifact" id="artifact" aria-label="View featured record"></button>
+      <div class="caption"><button class="flip" id="prev" aria-label="Previous featured record">←</button><button id="caption" aria-live="polite"></button><button class="flip" id="nextArt" aria-label="Next featured record">→</button></div>
+    </div>
   </div>
 </header>
-
+<div id="overview" class="wrap">
+  <div class="rowtitle"><h2>The four branches</h2><a href="#people">Browse everyone →</a></div>
+  <div class="lines" id="lines"></div>
+  <div id="stats" class="stats"></div>
+  <div class="rowtitle"><h2>From the archive</h2><a href="#records">All records →</a></div>
+  <div id="highnotes"></div>
+</div>
+<div class="switcher wrap" id="switcher" hidden></div>
 <section id="explore">
   <div class="wrap">
     <div class="shead">
-      <div><span class="kicker">The fan</span><h2>Every generation, in one fan</h2></div>
-      <p>Each ring is a generation, out to the furthest ancestors found. Scroll or pinch to zoom into the outer rings and drag to move around. Click anyone to open their profile.</p>
+      <div><span class="kicker">The fan</span><h2>Ancestry fan</h2></div>
+      <p>Each ring takes you back one generation. Select a name for its records or choose a branch to see it in detail.</p>
     </div>
     <div class="fanbox">
       <div class="fanbar">
         <div class="crumbs" id="crumbs"></div>
         <button class="btn" id="fzin" title="Zoom in">+</button><button class="btn" id="fzout" title="Zoom out">−</button><button class="btn" id="ffit">Fit</button>
-        <button class="btn" id="down" title="Move the centre one generation toward JohnPaul">↓ Down a generation</button>
+        <button class="btn" id="down" title="Move the centre one generation toward JohnPaul">One level back</button>
         <button class="btn" id="home">JohnPaul</button>
       </div>
       <div class="fan"><svg id="fan" role="img" aria-label="Fan chart of every generation"></svg></div>
@@ -409,26 +426,27 @@ footer b{color:#e6dcc8;font-family:var(--serif);font-weight:500;font-size:18px}
 <section id="bigtree">
   <div class="wrap">
     <div class="shead">
-      <div><span class="kicker">The whole tree</span><h2>Every branch we have found</h2></div>
-      <p>All the ancestors on one map, each with the brothers and sisters the records name. JohnPaul is on the left; every step right is a generation further back. It opens zoomed out so you can see the shape of each line: scroll or pinch to zoom in, drag to move, type a name to jump to someone, and click anyone for their profile.</p>
+      <div><span class="kicker">The whole tree</span><h2>Whole family tree</h2></div>
+      <p>Start with four generations or expand the tree to include every generation and siblings. Drag to move and tap a name to open their profile.</p>
     </div>
     <div class="treebox">
       <div class="fanbar">
-        <input id="tfind" list="tlist" placeholder="Find someone in the tree…" autocomplete="off" aria-label="Find someone in the tree"><datalist id="tlist"></datalist>
+        <input type="search" id="tfind" list="tlist" placeholder="Find someone in the tree…" autocomplete="off" aria-label="Find someone in the tree"><datalist id="tlist"></datalist>
+        <button class="btn dark" id="depth">Show all generations</button>
         <button class="btn" id="tzin" title="Zoom in">+</button><button class="btn" id="tzout" title="Zoom out">−</button>
-        <button class="btn" id="tfit">Whole tree</button><button class="btn" id="thome">Back to JohnPaul</button>
+        <button class="btn" id="tfit">Fit</button><button class="btn" id="thome">Back to JohnPaul</button>
       </div>
       <svg id="btree" role="img" aria-label="The whole family tree"></svg>
     </div>
   </div>
 </section>
 
-<aside class="drawer" id="drawer" aria-label="Profile"><button class="dx" id="dclose" aria-label="Close profile">×</button><div class="panel" id="panel" aria-live="polite"></div></aside>
+<div id="scrim" hidden></div><aside role="dialog" aria-modal="true" inert class="drawer" id="drawer" aria-label="Profile"><button class="dx" id="dclose" aria-label="Close profile">×</button><div class="panel" id="panel" aria-live="polite"></div></aside>
 
 <section id="people">
   <div class="wrap">
     <div class="shead">
-      <div><span class="kicker">Everyone</span><h2>Every ancestor found</h2></div>
+      <div><span class="kicker">Everyone</span><h2>Family directory</h2></div>
       <p>The whole tree as one list. Filter by line or by how well each person is proven, or type a name or place.</p>
     </div>
     <div class="dirbar">
@@ -455,7 +473,7 @@ footer b{color:#e6dcc8;font-family:var(--serif);font-weight:500;font-size:18px}
 
 <section id="stories">
   <div class="wrap">
-    <div class="shead"><div><span class="kicker">Stories</span><h2>Their stories, from the records</h2></div><p>Sixteen stories pieced together only from censuses, registers, newspapers and land books. Click a name to open that person, or a record to see it.</p></div>
+    <div class="shead"><div><span class="kicker">Stories</span><h2>Family stories</h2></div><p>Read a story, meet the people in it and see the original records.</p></div>
     <div class="stories" id="storygrid"></div>
   </div>
 </section>
@@ -476,7 +494,7 @@ footer b{color:#e6dcc8;font-family:var(--serif);font-weight:500;font-size:18px}
 
 <section id="places">
   <div class="wrap">
-    <div class="shead"><div><span class="kicker">Places</span><h2>Where they lived</h2></div><p>Every place the records put an ancestor, from French parishes in the 1600s to the Bronx. Dashed lines are journeys. Click a dot or a place for its story, the people there and the records.</p></div>
+    <div class="shead"><div><span class="kicker">Places</span><h2>Where they lived</h2></div><p>Explore the places in the records. Dashed lines connect stops on a journey. Select a place to see who lived there.</p></div>
     <div class="dirbar">
       <input id="mq" type="search" placeholder="Search places or people…" aria-label="Search places">
       <div class="chips" id="mlines"></div>
@@ -510,20 +528,21 @@ footer b{color:#e6dcc8;font-family:var(--serif);font-weight:500;font-size:18px}
 
 <section id="next">
   <div class="wrap">
-    <div class="shead"><div><span class="kicker">Still to find</span><h2>Where each line stops</h2></div><p>Every line has been followed until the online records ran out. Here is why each one stops, and the record that would take it further.</p></div>
+    <div class="shead"><div><span class="kicker">Still to find</span><h2>Where each line stops</h2></div><p>These gaps in the tree have a specific next step. Expand an entry to see the evidence and the record that could resolve it.</p></div>
     <div class="nextgrid" id="dead"></div>
     <div class="qs" id="qs"></div>
   </div>
 </section>
 
+</main>
 <footer><div class="wrap">
   <div><b>JohnPaul’s Ancestors</b><br>Research by JohnPaul Roche with Claude and Codex. <span id="upd"></span></div>
   <div style="max-width:560px"><b style="font-size:14px;font-family:var(--sans);color:#cfc6b4">How sure are we?</b><br><i>Confirmed</i>: a record names the relationship. <i>Probable</i>: strong evidence, such as an index match backed by other records. <i>Lead</i>: possible, not yet proven. <i>Family memory</i>: from the family, still needs a record.</div>
 </div></footer>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true">
+<div class="lb" id="lb" aria-label="Source viewer" role="dialog" aria-modal="true">
   <div class="stage" id="lbstage"></div>
-  <div class="side"><button class="x" id="lbx" aria-label="Close">×</button><div id="lbside"></div></div>
+  <div class="side"><button class="x" id="lbx" aria-label="Close record">×</button><div id="lbside"></div></div>
 </div>
 
 <script src="data.js"></script>
@@ -573,31 +592,10 @@ const DEAD = {}; R.deadEnds.forEach(d=>{ if(d.n) (DEAD[d.n] ||= []).push(d); });
 function badges(n){
   const p=P[n]||{}, out=[], seen=new Set();
   (MEM[n]||[]).forEach(m=>{ const k=socKey(m.society); if(seen.has(k)) return; seen.add(k); const st=String(m.status||""); out.push(`<span class="badge" title="${esc(m.society)}: ${esc(st)}">${esc(SOC[k].b)}${stWord(st)!=="confirmed"?` <span style="font-weight:400;opacity:.8">(${stWord(st)})</span>`:""}</span>`); });
-  if(WELL(n)) out.push(`<span class="badge doc" title="One of the best-documented people in the tree">⚑ Well documented · ${NREC(n)} records</span>`);
+  if(WELL(n)) out.push(`<span class="badge documented" title="One of the best-documented people in the tree">⚑ Well documented · ${NREC(n)} records</span>`);
   if(isImm(p)) out.push(`<span class="badge soft">Immigrant</span>`);
   return out.join("");
 }
-
-/* hero */
-(function hero(){
-  $("#sub").textContent = F.subtitle;
-  const ids = Object.keys(P).map(Number), people = Object.values(P);
-  const maxg = Math.max(...ids.map(gen));
-  const imm = people.filter(p=>isImm(p) && !dupOf(p)).length;
-  const imgs = Object.values(S).filter(s=>s.img).length;
-  $("#stats").innerHTML = [[ids.length,"ancestors identified"],[maxg,"generations back"],[Object.keys(S).length,"records linked"],[imgs,"record images"],[imm,"immigrants to New France"]].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join("");
-  const start={roche:4,begley:5,lasalle:6,kent:7};
-  $("#lines").innerHTML = ["roche","begley","lasalle","kent"].map(b=>{
-    const mine = ids.filter(n=>n>=4 && branchOf(n)===b);
-    const deep = Math.max(...mine.map(gen)) - 1;
-    const conf = mine.filter(n=>P[n].grade==="ok").length;
-    return `<button class="lcard" data-n="${start[b]}" style="--c:${BR[b].hex}"><span class="who">${BR[b].who} · ${esc(P[start[b]].name)}</span><b>${BR[b].name}</b><div class="facts"><em>${mine.length}</em> ancestors · <em>${deep}</em> generations back<br><em>${conf}</em> confirmed by a record<br>${BR[b].from}</div></button>`; }).join("");
-  $$(".lcard").forEach(a=>a.addEventListener("click",()=>{ focusFan(+a.dataset.n); select(+a.dataset.n,{open:true}); $("#explore").scrollIntoView({behavior:"smooth"}); }));
-  let g=""; for(let i=0;i<18;i++){ let d="M-50 "+(60+i*32); for(let x=-50;x<=1250;x+=50){ d+=` L${x} ${60+i*32+Math.sin(x/140+i*.7)*18+Math.cos(x/60+i)*6}`;} g+=`<path d="${d}"/>`;} $("#topo").innerHTML=g;
-  $("#upd").textContent = "Updated " + F.updated + ".";
-  const pick = ["wb3","mpw1915","wl1"].filter(k=>S[k]&&S[k].img);
-  $("#collage").innerHTML = pick.map(k=>`<img src="img/thumbs/${esc(S[k].img)}" alt="">`).join("");
-})();
 
 /* zoom + pan for an SVG (wheel, drag, pinch) */
 function zoomable(svg){
@@ -613,7 +611,7 @@ function zoomable(svg){
   st.fit=()=>set(st.full.slice());
   st.center=(x,y,w)=>{ const r=svg.getBoundingClientRect(); const h=w*r.height/Math.max(1,r.width); set([x-w/2,y-h/2,w,h]); };
   st.maxZoom=400;
-  svg.addEventListener("wheel",e=>{ e.preventDefault(); st.zoom(Math.exp(-e.deltaY*(e.ctrlKey?0.01:0.0016)), e.clientX, e.clientY); },{passive:false});
+  svg.addEventListener("wheel",e=>{ if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey)return; e.preventDefault(); st.zoom(Math.exp(-e.deltaY*(e.ctrlKey?0.01:0.0016)), e.clientX, e.clientY); },{passive:false});
   svg.addEventListener("pointerdown",e=>{ st.pts.set(e.pointerId,[e.clientX,e.clientY]); st.moved=false; st.travel=0; st.dist=0; });
   svg.addEventListener("pointermove",e=>{ if(!st.pts.has(e.pointerId)) return; const prev=st.pts.get(e.pointerId); st.pts.set(e.pointerId,[e.clientX,e.clientY]);
     if(st.pts.size===1){ const dx=e.clientX-prev[0], dy=e.clientY-prev[1]; st.travel+=Math.abs(dx)+Math.abs(dy);
@@ -637,6 +635,7 @@ const inLine = (n,f) => { const d=gen(n)-gen(f); return d>=0 && (n>>d)===f; };
 function maxRel(f){ let m=4; for(const k in P){ const n=+k; if(inLine(n,f)) m=Math.max(m,gen(n)-gen(f)); } return m; }
 const FZ = zoomable($("#fan"));
 function fan(resetView){
+  $$('#branchChips [data-branch]').forEach(b=>{const on=+b.dataset.branch===FOCUS;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
   const G=maxRel(FOCUS), RG=[]; let acc=0; for(let g=0;g<=G;g++){ const w=RW[Math.min(g,RW.length-1)]; RG.push([acc,acc+w]); acc+=w; }
   const R=acc; FCX=R+24; FCY=R+16;
   let defs="", out="";
@@ -709,18 +708,23 @@ $("#home").addEventListener("click",()=>focusFan(1));
 $("#fzin").addEventListener("click",()=>FZ.zoom(1.6));
 $("#fzout").addEventListener("click",()=>FZ.zoom(1/1.6));
 $("#ffit").addEventListener("click",()=>FZ.fit());
-$("#legend").innerHTML = ["roche","begley","lasalle","kent"].map(b=>`<span><i style="background:${BR[b].hex}"></i>${BR[b].name}</span>`).join("") + `<span class="note">Scroll or pinch to zoom · drag to move · double-click someone to make them the centre · solid = confirmed, lighter = probable, dashed = lead or not found</span>`;
+$("#legend").innerHTML = ["roche","begley","lasalle","kent"].map(b=>`<span><i style="background:${BR[b].hex}"></i>${BR[b].name}</span>`).join("") + `<span class="note">Drag to pan · Pinch or Ctrl + scroll to zoom · Solid means confirmed, lighter means probable, dashed marks a lead or gap</span>`;
 
 /* the whole family tree: every ancestor, with brothers and sisters */
 const BT={W:236,H:52,SL:16,GX:300,GAP:16};
 const TZ = zoomable($("#btree")); TZ.maxZoom=60;
 const BPOS={};
+let expanded=false;
 function bigTree(){
+  for(const k in BPOS)delete BPOS[k];
+  $("#depth").textContent=expanded?'Show four generations':'Show all generations';
+  $("#depth").setAttribute('aria-pressed',expanded);
+  const include=n=>P[n]&&(expanded||n<16);
   // tidy layout: each subtree keeps a per-generation contour so short lines tuck in beside long ones
-  const OWN=n=>{ const k=(P[n].siblings||[]).length; return BT.H+(k?k*BT.SL+10:0); };
+  const OWN=n=>{ const k=expanded?(P[n].siblings||[]).length:0; return BT.H+(k?k*BT.SL+10:0); };
   const OFF={};
   const lay=n=>{
-    const own=OWN(n), f=P[2*n]?lay(2*n):null, m=P[2*n+1]?lay(2*n+1):null;
+    const own=OWN(n), f=include(2*n)?lay(2*n):null, m=include(2*n+1)?lay(2*n+1):null;
     const top=[0], bot=[own];
     if(f&&m){
       let d=-Infinity; for(let k=0;k<Math.min(f.bot.length,m.top.length);k++) d=Math.max(d,f.bot[k]+BT.GAP-m.top[k]);
@@ -732,7 +736,7 @@ function bigTree(){
     return {top,bot};
   };
   const C=lay(1);
-  const place=(n,y)=>{ BPOS[n]={x:gen(n)*BT.GX, y}; for(const c of [2*n,2*n+1]) if(P[c]) place(c,y+OFF[c]); };
+  const place=(n,y)=>{ BPOS[n]={x:gen(n)*BT.GX, y}; for(const c of [2*n,2*n+1]) if(include(c)) place(c,y+OFF[c]); };
   place(1,0);
   const minY=Math.min(...C.top), tot=Math.max(...C.bot)-minY;
   for(const k in BPOS) BPOS[k].y-=minY;
@@ -747,29 +751,34 @@ function bigTree(){
     const nm=cleanName(p.name), sub=[p.years,p.place].filter(Boolean).join(" · ");
     const dash = p.grade==="lead"||p.grade==="family";
     const tag = "";
-    nodes+=`<g class="bn ${n===SEL?"sel":""}" data-n="${n}" transform="translate(${b.x} ${b.y})"><title>${esc(nm)}${p.years?" · "+esc(p.years):""} · ${esc(rel(n))}</title>
+    nodes+=`<g role="button" tabindex="0" class="bn ${n===SEL?"sel":""}" data-n="${n}" transform="translate(${b.x} ${b.y})"><title>${esc(nm)}${p.years?" · "+esc(p.years):""} · ${esc(rel(n))}</title>
       <rect class="box" width="${BT.W}" height="${BT.H}" rx="10" stroke="${col}" ${dash?'stroke-dasharray="5 4"':''}/><rect width="${BT.W}" height="${BT.H}" rx="10" fill="${col}" fill-opacity=".10" pointer-events="none"/>
       <rect width="6" height="${BT.H}" rx="3" fill="${col}" opacity="${OPAC[p.grade]??.5}"/>
       ${WELL(n)?`<text x="${BT.W-10}" y="18" text-anchor="end" class="bdoc" fill="${col}">⚑ ${NREC(n)}</text>`:""}<text x="16" y="22" class="btn1">${tag}${esc(nm.length>27?nm.slice(0,26)+"…":nm)}</text>
       <text x="16" y="40" class="btn2">${esc(sub.length>40?sub.slice(0,39)+"…":sub)}</text>
-      ${(p.siblings||[]).map((s,i)=>`<text x="16" y="${BT.H+18+i*BT.SL}" class="bsib">${i===0?"siblings: ":"           "}${esc(s.name)}${s.years?" ("+esc(s.years)+")":""}</text>`).join("")}
+      ${(expanded?p.siblings||[]:[]).map((s,i)=>`<text x="16" y="${BT.H+18+i*BT.SL}" class="bsib">${i===0?"siblings: ":"           "}${esc(s.name)}${s.years?" ("+esc(s.years)+")":""}</text>`).join("")}
     </g>`;
   }
   let labels="";
-  for(const n of [4,5,6,7]) if(BPOS[n]){ const b=BPOS[n]; labels+=`<text x="${b.x-20}" y="${b.y-40}" class="bbr" fill="${BR[branchOf(n)].hex}">${esc(BR[branchOf(n)].name)} line</text>`; }
+  for(const n of [4,5,6,7]) if(expanded&&BPOS[n]){ const b=BPOS[n]; labels+=`<text x="${b.x-20}" y="${b.y-40}" class="bbr" fill="${BR[branchOf(n)].hex}">${esc(BR[branchOf(n)].name)} line</text>`; }
   const svg=$("#btree");
   svg.innerHTML=`<g class="bte">${edges}</g>${heads}${labels}${nodes}`;
   TZ.full=[-40,-60,G*BT.GX+BT.W+80,tot+100];
   $$("#btree .bn").forEach(g=>g.addEventListener("click",()=>select(+g.dataset.n,{open:true})));
   $("#tlist").innerHTML = Object.entries(P).filter(([n,p])=>!dupOf(p)).map(([n,p])=>`<option value="${esc(cleanName(p.name))}${p.years?" ("+esc(p.years)+")":""}">`).join("");
 }
-function treeHome(){ const b=BPOS[1]; TZ.center(b.x+560, b.y+BT.H/2, 1400); }
-function showInTree(n){ const b=BPOS[n]; if(!b) return; TZ.center(b.x+BT.W/2, b.y+BT.H/2, 1300); }
+function treeHome(){
+  const svg=$("#btree"),w=svg.clientWidth;
+  const width=Math.min(1230,Math.max(575,w*1.32));
+  TZ.center(width/2-24,BPOS[1].y+BT.H/2,width);
+}
+$("#depth").onclick=()=>{expanded=!expanded;bigTree();if(expanded)TZ.fit();else treeHome()};
+function showInTree(n){ if(!BPOS[n]&&P[n]){expanded=true;bigTree();} const b=BPOS[n]; if(!b) return; TZ.center(b.x+BT.W/2, b.y+BT.H/2, Math.min(1000,$("#btree").clientWidth*1.15)); }
 $("#tzin").addEventListener("click",()=>TZ.zoom(1.5));
 $("#tzout").addEventListener("click",()=>TZ.zoom(1/1.5));
 $("#tfit").addEventListener("click",()=>TZ.fit());
-$("#thome").addEventListener("click",treeHome);
-$("#tfind").addEventListener("change",()=>{ const v=$("#tfind").value.trim().toLowerCase(); const hit=Object.entries(P).find(([n,p])=>!dupOf(p)&&(cleanName(p.name)+(p.years?" ("+p.years+")":"")).toLowerCase()===v) || Object.entries(P).find(([n,p])=>cleanName(p.name).toLowerCase().includes(v)); if(hit){ select(+hit[0],{open:true}); showInTree(+hit[0]); } });
+$("#thome").onclick=()=>{if(expanded){expanded=false;bigTree()}treeHome()};
+$("#tfind").addEventListener("change",()=>{ const v=$("#tfind").value.trim().toLowerCase(); const hit=Object.entries(P).find(([n,p])=>!dupOf(p)&&(cleanName(p.name)+(p.years?" ("+p.years+")":"")).toLowerCase()===v) || Object.entries(P).find(([n,p])=>cleanName(p.name).toLowerCase().includes(v)); if(v&&hit){ select(+hit[0],{open:true}); showInTree(+hit[0]); } });
 
 /* profile */
 const DK = [["Work",/occup|work|employ|trade|career|job|profession/],["Homes & land",/land|resid|address|farm|house|propert|valuation|lease|deed|home/],["Church & family events",/relig|parish|bapt|marri|burial|church|godparent|sponsor|witness|family|child|sibling|death|birth/],["Military",/milit|army|regiment|war|service|soldier/],["Other",/.*/]];
@@ -806,16 +815,16 @@ function panel(n){
     ${p.siblings&&p.siblings.length?`<h4>Brothers and sisters</h4>${p.siblings.map(s=>`<div class="sib"><b>${esc(s.name)}</b>${s.years?` · ${esc(s.years)}`:""}${s.note?`<br><span>${esc(s.note)}</span>`:""}</div>`).join("")}`:""}
     <h4>Family</h4>
     <div class="famnav">${personBtn(2*n,"Father")}${personBtn(2*n+1,"Mother")}${n>1?`<div class="child">${personBtn(n>>1,"Their child, in your line")}</div>`:""}</div>
-    <div class="pact">${P[n]&&hasAnc(n)?`<button class="btn dark" data-center="${n}">Fan of their ancestors</button>`:""}${BPOS[n]?`<button class="btn" data-intree="${n}">Find in the whole tree</button>`:""}</div>
+    <div class="pact">${P[n]&&hasAnc(n)?`<button class="btn dark" data-center="${n}">Fan of their ancestors</button>`:""}${P[n]?`<button class="btn" data-intree="${n}">Find in the whole tree</button>`:""}</div>
     ${leads.length?`<h4>Leads for the next generation</h4>${detailsHTML(leads)}`:""}
     ${srcs.length?`<h4>Records (${srcs.length})</h4><div class="srcl">${srcs.map(k=>`<button data-src="${k}"><em>${esc(S[k].year)}</em>${esc(S[k].title)}${S[k].img?"<i>image</i>":""}</button>`).join("")}</div>`:(n>3?`<h4>Records</h4><div style="color:var(--muted);font-size:14px">No record of their own yet; see the child they connect to.</div>`:"")}
     ${dead.map(d=>`<div class="deadend"><b>Where this line stops</b><p>${esc(d.why)}</p>${d.next?`<p><i>What would continue it:</i> ${esc(d.next)}</p>`:""}</div>`).join("")}`;
   $$("#panel [data-src]").forEach(x=>x.addEventListener("click",()=>openSrc(x.dataset.src)));
   $$("#panel [data-go]").forEach(x=>x.addEventListener("click",()=>select(+x.dataset.go,{open:true})));
-  $$("#panel [data-center]").forEach(x=>x.addEventListener("click",()=>{ focusFan(+x.dataset.center); $("#explore").scrollIntoView({behavior:"smooth"}); }));
-  $$("#panel [data-story]").forEach(x=>x.addEventListener("click",()=>$("#story"+x.dataset.story).scrollIntoView({behavior:"smooth",block:"start"})));
-  $$("#panel [data-intree]").forEach(x=>x.addEventListener("click",()=>{ $("#bigtree").scrollIntoView({behavior:"smooth"}); showInTree(+x.dataset.intree); }));
-  $("#drawer").scrollTop=0;
+  $$("#panel [data-center]").forEach(x=>x.addEventListener("click",()=>{ visit("explore"); focusFan(+x.dataset.center); }));
+  $$("#panel [data-story]").forEach(x=>x.addEventListener("click",()=>visit("story"+x.dataset.story)));
+  $$("#panel [data-intree]").forEach(x=>x.addEventListener("click",()=>{ visit("bigtree"); showInTree(+x.dataset.intree); }));
+  organizeProfile(n); $("#drawer").scrollTop=0;
 }
 function select(n,opt={}){
   n=+n; SEL=n;
@@ -823,41 +832,36 @@ function select(n,opt={}){
   $$("#fan .seg").forEach(s=>s.classList.toggle("sel", +s.dataset.n===n));
   $$("#btree .bn").forEach(s=>s.classList.toggle("sel", +s.dataset.n===n));
   panel(n);
-  if(opt.open) $("#drawer").classList.add("open");
-  history.replaceState(null,"","#p"+n);
+  if(opt.open) openProfile(n);
 }
-const go = (n,opt={}) => { if(opt.center!=null) focusFan(opt.center); select(n,{open:true}); };
-$("#dclose").addEventListener("click",()=>$("#drawer").classList.remove("open"));
-document.addEventListener("keydown",e=>{ if(e.key==="Escape" && !$("#lb").classList.contains("open")) $("#drawer").classList.remove("open"); });
-
-
 /* search */
 const IDX = Object.entries(P).filter(([n,p])=>!dupOf(p)).map(([n,p])=>({n:+n,p,t:(cleanName(p.name)+" "+(p.full||"")+" "+(p.place||"")).toLowerCase()}));
-function find(q){ q=q.trim().toLowerCase(); if(!q) return []; const ws=q.split(/\s+/); return IDX.filter(x=>ws.every(w=>x.t.includes(w))).sort((a,b)=>gen(a.n)-gen(b.n)).slice(0,9); }
+function find(q){ q=fold(q.trim()); if(!q) return []; const ws=q.split(/\s+/); return IDX.filter(x=>ws.every(w=>fold(x.t).includes(w))).sort((a,b)=>gen(a.n)-gen(b.n)).slice(0,9); }
 let qAct=-1;
 $("#q").addEventListener("input",()=>{
   const r=find($("#q").value); qAct=-1;
   $("#qres").innerHTML = r.length? r.map(x=>`<button data-n="${x.n}"><i style="background:${BR[branchOf(x.n)].hex}"></i>${esc(cleanName(x.p.name))}<small>${esc(x.p.years||"")} · gen ${gen(x.n)+1}</small></button>`).join("") : ($("#q").value.trim()?`<button disabled>No match</button>`:"");
   $("#qres").classList.toggle("open", !!$("#q").value.trim());
-  $$("#qres [data-n]").forEach(b=>b.addEventListener("mousedown",e=>{ e.preventDefault(); pick(+b.dataset.n); }));
+  $$("#qres [data-n]").forEach(b=>b.addEventListener("click",()=>pick(+b.dataset.n)));
 });
-$("#q").addEventListener("keydown",e=>{ const bs=$$("#qres [data-n]"); if(!bs.length) return;
-  if(e.key==="ArrowDown"||e.key==="ArrowUp"){ e.preventDefault(); qAct=(qAct+(e.key==="ArrowDown"?1:-1)+bs.length)%bs.length; bs.forEach((b,i)=>b.classList.toggle("act",i===qAct)); }
+$("#q").addEventListener("keydown",e=>{ const bs=$$("#qres.open [data-n]"); if(!bs.length) return;
+  if(e.key==="ArrowDown"||e.key==="ArrowUp"){ e.preventDefault(); qAct=(qAct+(e.key==="ArrowDown"?1:-1)+bs.length)%bs.length; bs.forEach((b,i)=>b.classList.toggle("act",i===qAct)); bs[qAct].scrollIntoView({block:"nearest"}); }
   if(e.key==="Enter"){ e.preventDefault(); pick(+(bs[qAct>=0?qAct:0]).dataset.n); }
   if(e.key==="Escape") $("#qres").classList.remove("open"); });
-$("#q").addEventListener("blur",()=>setTimeout(()=>$("#qres").classList.remove("open"),150));
-function pick(n){ $("#qres").classList.remove("open"); $("#q").value=""; goTo(n); }
+document.addEventListener("click",e=>{if(!e.target.closest(".search"))$("#qres").classList.remove("open")});
+function pick(n){ $("#qres").classList.remove("open"); $("#q").value=""; $("#qres").replaceChildren(); goTo(n); }
 
 /* directory */
 let DL="all", DG="all";
 const ROWS = Object.entries(P).map(([n,p])=>({n:+n,p})).filter(x=>x.n>1).sort((a,b)=>gen(a.n)-gen(b.n)||a.n-b.n);
 function directory(){
-  const q=$("#dq").value.trim().toLowerCase();
-  const vis = ROWS.filter(({n,p})=> (DL==="all"||branchOf(n)===DL) && (DG==="all"||p.grade===DG) && (!q || (p.name+" "+(p.full||"")+" "+(p.place||"")).toLowerCase().includes(q)));
+  const q=fold($("#dq").value.trim());
+  const vis = ROWS.filter(({n,p})=> (DL==="all"||branchOf(n)===DL) && (DG==="all"||p.grade===DG) && (!q || fold([p.name,p.full,p.place,p.years].join(" ")).includes(q)));
   $("#dcount").textContent = `${vis.length} of ${ROWS.length} shown`;
   $("#dir").innerHTML = `<div class="row head"><span>Gen</span><span>Name</span><span>Years</span><span>Place</span><span>Line</span><span>Proof</span></div>` + vis.map(({n,p})=>{
     const tag = WELL(n)?`⚑ well documented (${NREC(n)} records)`: (MEM[n]? SOC[socKey(MEM[n][0].society)].b : (isImm(p)?"immigrant":""));
-    return `<div class="row" data-n="${n}"><span class="gtag">${gen(n)+1}</span><span class="nm">${esc(cleanName(p.name))}${tag?`<small>${esc(tag)}</small>`:""}</span><span style="font-size:13px;color:var(--ink2)">${esc(p.years||"")}</span><span class="pl">${esc(p.place||"")}</span><span class="ln"><i style="background:${BR[branchOf(n)].hex}"></i>${BR[branchOf(n)].name}</span><span><span class="pill grade ${p.grade}">${GRADE[p.grade]}</span></span></div>`; }).join("");
+    return `<div class="row" tabindex="0" role="button" data-n="${n}"><span class="gtag">${gen(n)+1}</span><span class="nm">${esc(cleanName(p.name))}${tag?`<small>${esc(tag)}</small>`:""}</span><span style="font-size:13px;color:var(--ink2)">${esc(p.years||"")}</span><span class="pl">${esc(p.place||"")}</span><span class="ln"><i style="background:${BR[branchOf(n)].hex}"></i>${BR[branchOf(n)].name}</span><span><span class="pill grade ${p.grade}">${GRADE[p.grade]}</span></span></div>`; }).join("");
+  if(!vis.length) $("#dir").innerHTML=empty("people");
   $$("#dir .row[data-n]").forEach(r=>r.addEventListener("click",()=>goTo(+r.dataset.n)));
 }
 $("#dlines").innerHTML = ["all","roche","begley","lasalle","kent"].map(b=>`<button class="chip ${b==="all"?"on":""}" data-b="${b}">${b==="all"?"All lines":`<i style="background:${BR[b].hex}"></i>${BR[b].name}`}</button>`).join("");
@@ -946,8 +950,8 @@ let ML="all", MQ="", MJ=true, MAP=null, MK=[], MLINES=[];
 function placeCard(p,i){ const ppl=(p.people||[]).filter(n=>P[n]&&!dupOf(P[n])).slice(0,6);
   return `<div class="pcard" data-i="${i}" style="--c:${(BR[p.branch]||BR.root).hex}"><small>${esc(p.sub)}${p.years?` · ${esc(p.years)}`:""}${p.approx?" · approximate":""}</small><b>${esc(p.name)}</b><p>${esc(p.text)}</p>${ppl.length?`<div class="pppl">${ppl.map(n=>`<button data-go="${n}">${esc(cleanName(P[n].name))}</button>`).join("")}</div>`:""}</div>`; }
 function mapFilter(){
-  const PL=F.places, q=MQ.toLowerCase();
-  const ok=p=>(ML==="all"||p.branch===ML)&&(!q||(p.name+" "+p.sub+" "+p.text+" "+(p.people||[]).map(n=>P[n]?cleanName(P[n].name):"").join(" ")).toLowerCase().includes(q));
+  const PL=F.places, q=fold(MQ);
+  const ok=p=>(ML==="all"||p.branch===ML)&&(!q||fold([p.name,p.sub,p.text,...(p.people||[]).map(n=>P[n]?.name)].join(" ")).includes(q));
   const vis=PL.map((p,i)=>[p,i]).filter(([p])=>ok(p));
   $("#plist").innerHTML = vis.map(([p,i])=>placeCard(p,i)).join("") || `<div style="color:var(--muted)">No places match.</div>`;
   $("#mcount").textContent = `${vis.length} places`;
@@ -962,7 +966,7 @@ function map(){
   $("#mlines").innerHTML = ["all","roche","begley","lasalle","kent"].map(b=>`<button class="chip ${b==="all"?"on":""}" data-b="${b}">${b==="all"?"All lines":`<i style="background:${BR[b].hex}"></i>${BR[b].name}`}</button>`).join("") + `<button class="chip on" id="mjour">Journeys</button>`;
   $$("#mlines [data-b]").forEach(c=>c.addEventListener("click",()=>{ ML=c.dataset.b; $$("#mlines [data-b]").forEach(x=>x.classList.toggle("on",x===c)); mapFilter(); mapFit(); }));
   $("#mjour").addEventListener("click",()=>{ MJ=!MJ; $("#mjour").classList.toggle("on",MJ); mapFilter(); });
-  $("#mq").addEventListener("input",()=>{ MQ=$("#mq").value.trim(); mapFilter(); });
+  $("#mq").addEventListener("input",()=>{ MQ=$("#mq").value.trim(); mapFilter(); if(MAP&&MQ){ const pts=MK.filter(m=>MAP.hasLayer(m)).map(m=>m.getLatLng()); if(pts.length) MAP.fitBounds(pts,{maxZoom:10,padding:[35,35]}); } });
   $$("#mjump button").forEach(b=>b.addEventListener("click",()=>{ if(MAP){ const [la,ln,z]=b.dataset.v.split(",").map(Number); MAP.flyTo([la,ln],z,{duration:1.2}); } }));
   if(!window.L){ $("#map").innerHTML='<div style="padding:30px;color:#666">The map needs an internet connection.</div>'; mapFilter(); return; }
   MAP = L.map("map",{scrollWheelZoom:false, worldCopyJump:true});
@@ -985,7 +989,7 @@ function map(){
     MLINES.push([l,j]); });
   mapFit(); mapFilter();
 }
-function mapFit(){ if(!MAP) return; const pts=F.places.filter(p=>(ML==="all"||p.branch===ML)&&p.lng>-100&&p.lng<30).map(p=>[p.lat,p.lng]); if(pts.length) MAP.fitBounds(L.latLngBounds(pts).pad(.12)); }
+function mapFit(){ if(!MAP) return; const pts=F.places.filter(p=>(ML==="all"||p.branch===ML)&&Number.isFinite(p.lng)).map(p=>[p.lat,p.lng]); if(pts.length) MAP.fitBounds(L.latLngBounds(pts).pad(.12)); }
 
 /* records */
 let GL="all", GK="All", GSHOW=48;
@@ -994,15 +998,17 @@ const srcLine = k => lineCache[k] ||= (()=>{ const o=owners(k); if(!o.length) re
 const GKEYS = Object.keys(S).sort((a,b)=>(+!S[a].img)-(+!S[b].img) || String(S[a].year).localeCompare(String(S[b].year)));
 function kindGroup(k){ k=(k||"").toLowerCase(); if(k.includes("census")) return "Census"; if(k.includes("newspaper")||k.includes("magazine")||k.includes("obitu")) return "Newspapers"; if(k.includes("church")||k.includes("quebec")||k.includes("parish")||k.includes("bapt")) return "Church & Quebec"; if(k.includes("civil")||k.includes("government")||k.includes("passenger")||k.includes("military")||k.includes("voter")||k.includes("index")) return "Government"; if(k.includes("land")||k.includes("grave")||k.includes("burial")||k.includes("valuation")) return "Land & graves"; return "Other"; }
 function gallery(){
-  const q=$("#gq").value.trim().toLowerCase();
-  const vis = GKEYS.filter(k=>{ const s=S[k]; return (GL==="all"||srcLine(k)===GL) && (GK==="All"||kindGroup(s.kind)===GK) && (!q || (s.title+" "+s.pub+" "+s.desc+" "+s.year).toLowerCase().includes(q)); });
+  const q=fold($("#gq").value.trim());
+  const vis = GKEYS.filter(k=>{ const s=S[k]; return (GL==="all"||owners(k).some(n=>branchOf(n)===GL)||srcLine(k)===GL) && (GK==="All"||kindGroup(s.kind)===GK) && (!q || fold([s.title,s.pub,s.desc,s.year,...owners(k).map(n=>P[n].name)].join(" ")).includes(q)); });
+  visibleDocs=vis;
   $("#gcount").textContent = `${vis.length} records`;
-  $("#gal").innerHTML = vis.slice(0,GSHOW).map(k=>{ const s=S[k]; return `<div class="doc" data-k="${k}" style="--c:${BR[srcLine(k)].hex}">
+  $("#gal").innerHTML = vis.slice(0,GSHOW).map(k=>{ const s=S[k]; return `<div class="doc" tabindex="0" role="button" data-k="${k}" style="--c:${BR[srcLine(k)].hex}">
     ${s.img?`<img loading="lazy" src="img/thumbs/${esc(s.img)}" alt="${esc(s.title)}">`:""}
     <div class="cap"><small>${esc(s.kind)} · ${esc(s.year)}</small><b>${esc(s.title)}</b><span>${esc(s.pub)}</span></div></div>`; }).join("");
   $("#gmore").style.display = vis.length>GSHOW ? "" : "none";
   $("#gmore").textContent = `Show more records (${vis.length-GSHOW} more)`;
-  $$(".doc").forEach(d=>d.addEventListener("click",()=>openSrc(d.dataset.k)));
+  if(!vis.length) $("#gal").innerHTML=empty("records");
+  $$("#gal .doc").forEach(d=>d.addEventListener("click",()=>openSrc(d.dataset.k)));
 }
 $("#glines").innerHTML = ["all","roche","begley","lasalle","kent"].map(b=>`<button class="chip ${b==="all"?"on":""}" data-b="${b}">${b==="all"?"All lines":`<i style="background:${BR[b].hex}"></i>${BR[b].name}`}</button>`).join("");
 $("#gkinds").innerHTML = ["All","Census","Church & Quebec","Government","Newspapers","Land & graves","Other"].map((k,i)=>`<button class="chip ${i?"":"on"}" data-k="${k}">${k}</button>`).join("");
@@ -1019,11 +1025,11 @@ function openSrc(k){
   const pages=s.img?[s.img,...(s.more||[])]:[];
   $("#lbstage").innerHTML = s.img ? `<img id="lbimg" src="img/${esc(s.img)}" alt="${esc(s.title)}">${pages.length>1?`<div class="lbpages">${pages.map((f,i)=>`<button data-pg="${esc(f)}" class="${i?"":"on"}"><img src="img/thumbs/${esc(f)}" alt=""><span>${i===0?"Detail":"Page "+i}</span></button>`).join("")}</div>`:""}` : `<div class="noimg">${esc(s.title)}<br><span style="font-size:16px;font-style:normal;opacity:.7">No image saved for this record. Open the original from the panel.</span></div>`;
   $("#lbside").innerHTML = `<span class="kicker">${esc(s.kind)} · ${esc(s.year)}</span><h3>${esc(s.title)}</h3><div style="color:var(--muted);font-size:14px;margin-bottom:12px">${esc(s.pub)}</div><p>${esc(s.desc)}</p>${s.img?`<p style="font-size:13px;color:var(--muted)">Click the image to zoom.</p>`:""}${who?`<h4 style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:20px 0 6px">People in this record</h4>${who}`:""}${s.url&&/^http/.test(s.url)?`<div><a class="open" href="${esc(s.url)}" target="_blank" rel="noopener">Open the original ↗</a></div>`:""}`;
-  $("#lb").classList.add("open"); document.body.style.overflow="hidden";
+  showDocument(k);
   $$("#lbside [data-go]").forEach(x=>x.addEventListener("click",()=>{ closeLb(); goTo(+x.dataset.go); }));
   $$("#lbstage [data-pg]").forEach(x=>x.addEventListener("click",e=>{ e.stopPropagation(); $("#lbimg").src="img/"+x.dataset.pg; $("#lbstage").classList.remove("zoom"); $$("#lbstage [data-pg]").forEach(y=>y.classList.toggle("on",y===x)); }));
 }
-function closeLb(){ $("#lb").classList.remove("open"); document.body.style.overflow=""; }
+function closeLb(){ hideDocument(); }
 $("#lbx").addEventListener("click",closeLb);
 $("#lbstage").addEventListener("click",e=>{ if(e.target.id==="lbimg") $("#lbstage").classList.toggle("zoom"); else if(e.target===$("#lbstage")) closeLb(); });
 document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeLb(); });
@@ -1048,22 +1054,13 @@ function nextSteps(){
   const LINE = {"roche-limerick":"roche","kerry":"roche","begley":"begley","kent-dunn":"kent","keefe-grady":"lasalle","loiselle":"lasalle","quebec-origins":"lasalle"};
   const by={roche:[],begley:[],lasalle:[],kent:[]};
   R.deadEnds.forEach(d=>{ const b = d.n&&P[d.n] ? branchOf(d.n) : (LINE[d.line]||"lasalle"); (by[b]||by.lasalle).push(d); });
-  const lim = b => b==="lasalle"?10:8;
+  const lim = b => by[b].length;
   $("#dead").innerHTML = ["roche","begley","lasalle","kent"].map(b=>`<div class="ncol reveal" style="--c:${BR[b].hex}"><span class="kicker" style="color:${BR[b].hex}">${BR[b].who}</span><h3>${BR[b].name} line</h3>${by[b].slice(0,lim(b)).map(d=>`<details class="nitem"><summary><b ${d.n&&P[d.n]?`data-n="${d.n}"`:""}>${esc(cleanName(d.name))}</b>${d.next?`<span class="nx">Next: ${esc(String(d.next).split(/[;(]/)[0].trim())}</span>`:""}</summary><p>${esc(d.why)}</p>${d.next?`<p class="nfull"><i>What would continue it:</i> ${esc(d.next)}</p>`:""}</details>`).join("")}${by[b].length>lim(b)?`<div class="nitem" style="color:var(--muted)">…and ${by[b].length-lim(b)} more, shown on each person’s profile.</div>`:""}</div>`).join("");
   $$("#dead b[data-n]").forEach(x=>x.addEventListener("click",e=>{ e.preventDefault(); goTo(+x.dataset.n); }));
   $("#qs").innerHTML = (F.questions||[]).map(q=>`<div class="q reveal"><h3>${esc(q.q)}</h3><p>${esc(q.a)}</p></div>`).join("");
 }
 
-/* boot */
-highlights(); directory(); stories(); puzzles(); timeline(); gallery(); remember(); nextSteps();
-fan(true); bigTree(); TZ.fit();
-{ const h = location.hash.match(/^#p(\d+)$/); if(h && P[+h[1]]) select(+h[1],{open:true}); else select(1); }
-map();
-const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }),{threshold:.06});
-$$(".reveal").forEach(el=>io.observe(el));
-const navl=$$("nav a.l");
-const so = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) navl.forEach(a=>a.classList.toggle("on", a.getAttribute("href")==="#"+e.target.id)); }),{rootMargin:"-45% 0px -50% 0px"});
-$$("section[id]").forEach(s=>so.observe(s));
 </script>
+<script src="archive.js"></script>
 </body>
 </html>
