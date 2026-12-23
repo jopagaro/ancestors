@@ -126,7 +126,7 @@ section{padding:84px 0}
 .meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 14px}
 .pill{font-size:12px;border-radius:99px;padding:4px 11px;background:var(--paper2);color:var(--ink2)}
 .grade{font-weight:600}
-.grade.ok{background:#dcebd9;color:#245c24}.grade.strong{background:#e3e9f3;color:#2c4f80}.grade.family{background:#f3e6c7;color:#7a5a12}.grade.lead{background:#f1dfd6;color:#874021}.grade.unknown{background:#ebe7e0;color:#6b6b6b}
+.grade.ok{background:#dcebd9;color:#245c24}.grade.strong{background:#e3e9f3;color:#2c4f80}.grade.family{background:#f3e6c7;color:#7a5a12}.grade.lead{background:#f1dfd6;color:#874021}.grade.unknown{background:#ebe7e0;color:#6b6b6b}.grade.possible{background:#fffdf8;color:#874021;outline:1px dashed #b0704f;outline-offset:-1px}
 .badges{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 16px}
 .badge{font-size:12px;font-weight:600;border-radius:8px;padding:5px 10px;background:var(--gold2);color:#6b4d0e;display:inline-flex;gap:6px;align-items:center;border:1px solid #ead39b}
 .badge.soft{background:#f3efe6;color:var(--ink2);border-color:var(--line);font-weight:500}
@@ -567,8 +567,8 @@ const BR = {
   kent:{name:"Kent",hex:"#7d3c6b",who:"Mother’s mother",from:"Ireland, Austria & New York"},
   root:{name:"",hex:"#a87b16",who:"",from:""}
 };
-const GRADE = {ok:"Confirmed", strong:"Probable", family:"Family memory", lead:"Lead", unknown:"Not yet found"};
-const OPAC = {ok:1, strong:.8, family:.5, lead:.36, unknown:.07};
+const GRADE = {ok:"Confirmed", strong:"Probable", family:"Family memory", lead:"Lead", possible:"Possible line", unknown:"Not yet found"};
+const OPAC = {ok:1, strong:.8, family:.5, lead:.36, possible:.16, unknown:.07};
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const gen = n => Math.floor(Math.log2(+n));
@@ -662,11 +662,11 @@ function fan(resetView){
       const br = branchOf(n), grade = p ? p.grade : "unknown";
       const col = BR[br].hex, op = OPAC[grade] ?? .3, dark = op>.6;
       const fill = grade==="unknown" ? "#fffdf8" : col;
-      const dash = grade==="unknown"||grade==="family"||grade==="lead";
+      const dash = grade==="unknown"||grade==="family"||grade==="lead"||grade==="possible";
       const sw = g>8 ? .5 : g>5 ? 1 : 2;
       let shape;
       if(g===0) shape=`<path class="shape" d="M${FCX-r1} ${FCY} A${r1} ${r1} 0 0 1 ${FCX+r1} ${FCY} Z" fill="${col}" stroke="#fffdf8" stroke-width="3"/>`;
-      else shape=`<path class="shape" d="${arcPath(r0+(g>8?.4:1.5),r1-(g>8?.4:1.5),a0-(g>8?.02:.3),a1+(g>8?.02:.3))}" fill="${fill}" fill-opacity="${grade==="unknown"?1:op}" stroke="${grade==="unknown"||grade==="lead"?col:"#fffdf8"}" stroke-width="${dash?Math.min(1.4,sw):sw}" ${dash?'stroke-dasharray="5 4"':''}/>`;
+      else shape=`<path class="shape" d="${arcPath(r0+(g>8?.4:1.5),r1-(g>8?.4:1.5),a0-(g>8?.02:.3),a1+(g>8?.02:.3))}" fill="${fill}" fill-opacity="${grade==="unknown"?1:op}" stroke="${grade==="unknown"||grade==="lead"||grade==="possible"?col:"#fffdf8"}" stroke-width="${dash?Math.min(1.4,sw):sw}" ${dash?'stroke-dasharray="5 4"':''}/>`;
       const name = p ? cleanName(p.name) : (g>=4 ? "?" : "Not yet found");
       const yrs = p ? (p.years||"") : "";
       const tc = (g===0||dark) ? "#fff" : (grade==="unknown" ? "#8a8a84" : "#1d2326");
@@ -759,7 +759,7 @@ function bigTree(){
     for(const c of [2*n,2*n+1]) if(BPOS[c]){ const a=BPOS[c], x1=b.x+BT.W, y1=b.y+BT.H/2, x2=a.x, y2=a.y+BT.H/2, xm=x1+(x2-x1)/2;
       edges+=`<path d="M${x1} ${y1} H${xm} V${y2} H${x2}" stroke="${BR[branchOf(c)].hex}" />`; }
     const nm=cleanName(p.name), sub=[p.years,p.place].filter(Boolean).join(" · ");
-    const dash = p.grade==="lead"||p.grade==="family";
+    const dash = p.grade==="lead"||p.grade==="family"||p.grade==="possible";
     const tag = "";
     nodes+=`<g role="button" tabindex="0" class="bn ${n===SEL?"sel":""}" data-n="${n}" transform="translate(${b.x} ${b.y})"><title>${esc(nm)}${p.years?" · "+esc(p.years):""} · ${esc(rel(n))}</title>
       <rect class="box" width="${BT.W}" height="${BT.H}" rx="10" stroke="${col}" ${dash?'stroke-dasharray="5 4"':''}/><rect width="${BT.W}" height="${BT.H}" rx="10" fill="${col}" fill-opacity=".10" pointer-events="none"/>
@@ -823,7 +823,7 @@ function panel(n){
     ${HL[n]?`<h4>What the records say they did</h4><div class="ditem"><span class="dd"></span><span>${esc(HL[n])}</span></div>`:""}
     ${R.details[n]?`<h4>Details from the records</h4>${detailsHTML(R.details[n])}`:""}
     ${p.siblings&&p.siblings.length?`<h4>Brothers and sisters</h4>${p.siblings.map(s=>`<div class="sib"><b>${esc(s.name)}</b>${s.years?` · ${esc(s.years)}`:""}${s.note?`<br><span>${esc(s.note)}</span>`:""}</div>`).join("")}`:""}
-    ${p.branches&&p.branches.length?`<h4>Possible branches</h4><p class="brintro">Roche families on record around Croom and Adare, and how each could connect to this line. None of these links is proven yet.</p>${p.branches.map(x=>`<details class="pbr"><summary><span class="pill grade ${x.grade}">${GRADE[x.grade]||x.grade}</span><b>${esc(x.name)}</b>${x.years?` <i>${esc(x.years)}</i>`:""}${x.link?`<span class="plink">${esc(x.link)}</span>`:""}</summary>${x.place?`<p class="pplace">${esc(x.place)}</p>`:""}${x.note?`<p>${esc(x.note)}</p>`:""}${(x.src||[]).filter(k=>S[k]).map(k=>`<button class="rchip" data-src="${k}">${esc(S[k].year)} · ${esc(S[k].kind)}</button>`).join("")}</details>`).join("")}`:""}
+    ${p.branches&&p.branches.length?`<h4>Possible branches</h4><p class="brintro">${esc(p.branchesIntro||"Roche families on record around Croom and Adare, and how each could connect to this line. None of these links is proven yet.")}</p>${p.branches.map(x=>`<details class="pbr"><summary><span class="pill grade ${x.grade}">${GRADE[x.grade]||x.grade}</span><b>${esc(x.name)}</b>${x.years?` <i>${esc(x.years)}</i>`:""}${x.link?`<span class="plink">${esc(x.link)}</span>`:""}</summary>${x.place?`<p class="pplace">${esc(x.place)}</p>`:""}${x.note?`<p>${esc(x.note)}</p>`:""}${(x.src||[]).filter(k=>S[k]).map(k=>`<button class="rchip" data-src="${k}">${esc(S[k].year)} · ${esc(S[k].kind)}</button>`).join("")}</details>`).join("")}`:""}
     <h4>Family</h4>
     <div class="famnav">${personBtn(2*n,"Father")}${personBtn(2*n+1,"Mother")}${n>1?`<div class="child">${personBtn(n>>1,"Their child, in your line")}</div>`:""}</div>
     <div class="pact">${P[n]&&hasAnc(n)?`<button class="btn dark" data-center="${n}">Fan of their ancestors</button>`:""}${P[n]?`<button class="btn" data-intree="${n}">Find in the whole tree</button>`:""}</div>
