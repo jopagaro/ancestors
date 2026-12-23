@@ -4785,6 +4785,273 @@ window.FAMILY = {
  }
 ],
 
+  puzzles: [
+ {
+  "branch": "lasalle",
+  "people": [
+   12,
+   24,
+   48
+  ],
+  "title": "Loiselle to LaSalle: one family, nine spellings",
+  "q": "How do we know the LaSalles of Yonkers are the Loiselles of Vermont, when the name is spelled differently in almost every record?",
+  "steps": [
+   {
+    "text": "Your grandfather Paul’s obituary names his parents as Philip and Mary LaSalle, and the 1930 census finds them in Yonkers.",
+    "src": [
+     "obPL",
+     "cen1930ls"
+    ]
+   },
+   {
+    "text": "Philip’s own 1917 draft card, signed “Philip Joseph Loselle”, gives his birth as 8 November 1891 at Cohoes: the same date and place as Philip LaSalle.",
+    "src": [
+     "draft1917PL"
+    ]
+   },
+   {
+    "text": "With that date, the censuses find him as a boy in his father George’s household: “Lazell” at Rye in 1900 and “Lozlle” at Dover, New Jersey, in 1910, with his mother Delina (“Lina”) and his brothers Dewey and Harold.",
+    "src": [
+     "lqCen1900",
+     "cen1910dover"
+    ]
+   },
+   {
+    "text": "George’s 1941 funeral notice in Troy names his sons Philip, Dewey and Harold, and Delina’s 1951 obituary calls her son “Philip Loselle of Yonkers”.",
+    "src": [
+     "ttr1941",
+     "ttr1951"
+    ]
+   },
+   {
+    "text": "George was born at Pittsford, Vermont, in February 1866. The town clerk wrote him as “Lourett”; the French church in Rutland baptised him as “George Lonzo”, son of Maria “Goeslin”.",
+    "src": [
+     "lqBirth",
+     "wl1"
+    ]
+   },
+   {
+    "text": "The 1870 census finds “Philip Lasell”, 30, at Pittsford with Maria and a son George. Philip had married Maria Joslin in 1862, served in the 12th Vermont as “Philip Loesel”, and his widow drew a pension as the widow of “Philip Loeselle”.",
+    "src": [
+     "lqCen1870",
+     "lqMar1862",
+     "vt12roster",
+     "pensionPL"
+    ]
+   }
+  ],
+  "verdict": "Each step is tied by dates, places and family names, not by the spelling. Paul back to George is confirmed. George as the son of Philip Loiselle and Maria Gosselin is probable: Philip’s Civil War pension file, which usually lists the children, would prove it.",
+  "grade": "strong"
+ },
+ {
+  "branch": "lasalle",
+  "people": [
+   98,
+   99,
+   49
+  ],
+  "title": "Gosselin to Joslin: a French family in Vermont",
+  "q": "Why does a Québec family called Gosselin turn up in Vermont as the Joslins?",
+  "steps": [
+   {
+    "text": "François-Xavier Gosselin was baptised at Verchères, Québec, in 1802 and married Sophie Langevin there in 1826.",
+    "src": [
+     "lqBap1802",
+     "lqMar1826"
+    ]
+   },
+   {
+    "text": "About 1840 the family moved to Rutland, Vermont. The 1850 census wrote him as “Francis Joslin” and his wife as “Sophia Langsway”: an English-speaking enumerator spelling French names as they sounded.",
+    "src": [
+     "lqCen1850"
+    ]
+   },
+   {
+    "text": "The French church in Rutland kept writing the daughters as Gosselins, and in 1862 Maria Joslin, daughter of Francis and Sophia, married Philip Loiselle.",
+    "src": [
+     "wl5",
+     "lqMar1862"
+    ]
+   }
+  ],
+  "verdict": "Said aloud, Joslin is close to Gosselin, and Langsway to Langevin. The ages, birthplaces and children’s names line up across the Québec registers, the Rutland church and the census, so the link is graded probable.",
+  "grade": "strong"
+ },
+ {
+  "branch": "begley",
+  "people": [
+   5,
+   10,
+   11
+  ],
+  "title": "Agnes Begley of Cregganbane is Agnes Roche of New York",
+  "q": "How do we know your grandmother Agnes Roche is the Agnes born on the Begley farm?",
+  "steps": [
+   {
+    "text": "Applying for her Social Security card in 1952 as Agnes Roche, she gave her birth as 24 December 1932 at Crossmaglen and her parents as Henry Begley and Agnes Rice, the couple on the Begley farm at Creggan Bane.",
+    "src": [
+     "ssAgnes"
+    ]
+   },
+   {
+    "text": "When her sister Mary McGeever died in 1989, the obituary named Mary’s parents as Henry and Agnes Rice Begley and listed her sister “Agnes Roche of Croton Falls”.",
+    "src": [
+     "mhp1989"
+    ]
+   },
+   {
+    "text": "In Crossmaglen the parish still offers a yearly Mass for “John Begley, Margaret Clyne & Agnes Roche, Cregganbane & New York”.",
+    "src": [
+     "ucMass"
+    ]
+   },
+   {
+    "text": "Agnes Roche, aged 72, is buried at Gate of Heaven, Hawthorne, in the same grave as Thomas P. Roche.",
+    "src": [
+     "goh"
+    ]
+   }
+  ],
+  "verdict": "Three independent records join her maiden and married names, on both sides of the Atlantic. Confirmed.",
+  "grade": "ok"
+ },
+ {
+  "branch": "roche",
+  "people": [
+   8,
+   16,
+   32
+  ],
+  "title": "Which Patrick Roche? The 1926 passenger list",
+  "q": "New York had many men called Patrick Roche. How do we know which one came from Croom?",
+  "steps": [
+   {
+    "text": "Our Patrick married Mary O’Connell in 1929. The certificate names his parents as Michael Roche and Margaret Naughton and gives his birthplace as Limerick.",
+    "src": [
+     "mar1929"
+    ]
+   },
+   {
+    "text": "In April 1926 a Patrick Roche, 23, labourer, landed from the Cedric. He named his father at Ballinahown, Croom, and was going to his uncle Thomas Roche in New York.",
+    "src": [
+     "cedric1926"
+    ]
+   },
+   {
+    "text": "The 1911 census at Ballynahown, near Croom, has Michael and Margaret Roche with a son Patrick, 8½, and her father Thomas Naughton in the house.",
+    "src": [
+     "wrl4"
+    ]
+   },
+   {
+    "text": "His 1942 draft card gives his birth as 10 May 1902 in Limerick, and his signature matches the one on the 1929 marriage.",
+    "src": [
+     "draftPR"
+    ]
+   },
+   {
+    "text": "Uncle Thomas checks out too: Thomas Francis Roche’s 1940 death certificate, and his brothers David’s and Patrick’s marriage records, all name their parents as Patrick Roche and Mary Morrissy of Croom.",
+    "src": [
+     "dThomasFR",
+     "marDavidR",
+     "marPatrickR"
+    ]
+   }
+  ],
+  "verdict": "Parents’ names, age, townland, the uncle he went to and his own signature all agree. Confirmed.",
+  "grade": "ok"
+ },
+ {
+  "branch": "roche",
+  "people": [
+   9,
+   18,
+   19
+  ],
+  "title": "Mary O’Connell of Knocknagoshel",
+  "q": "O’Connell is one of the commonest names in Kerry. How was Mary’s family found?",
+  "steps": [
+   {
+    "text": "Her 1929 marriage names her parents as David O’Connell and Julia O’Connor.",
+    "src": [
+     "mar1929"
+    ]
+   },
+   {
+    "text": "In 1922 Mary O’Connell, 18, landed at Ellis Island. She gave her home as Knocknagoshel and her father as David, and was going to her cousin, Mrs Nellie Brosnahan.",
+    "src": [
+     "arr1922"
+    ]
+   },
+   {
+    "text": "The 1901 and 1911 censuses find David and Julia O’Connell farming at Knocknagashel West, with a daughter Mary, aged 6, in 1911.",
+    "src": [
+     "ker1901",
+     "ker1911"
+    ]
+   }
+  ],
+  "verdict": "The parents’ names, the townland and her age all agree, though no single record says all three at once. Very probable.",
+  "grade": "strong"
+ },
+ {
+  "branch": "kent",
+  "people": [
+   62,
+   31
+  ],
+  "title": "“Traymoore” and Mary O’Brien",
+  "q": "A 1929 newspaper says Richard Dunn’s first wife came from “Traymoore, County Waterford”. Where is that?",
+  "steps": [
+   {
+    "text": "The Hastings News, writing up Richard Dunn’s 78th birthday, says he married “Miss Mary O’Brien, from Traymoore County Waterford”.",
+    "src": [
+     "hn1929"
+    ]
+   },
+   {
+    "text": "There is no Traymoore in Waterford, but Tramore, a seaside town in the county, sounds just the same. The reporter wrote what he heard.",
+    "src": []
+   },
+   {
+    "text": "Other records name Helen Dunn Ladick’s mother as Mary Bryan, the same name with a different spelling. The same article lists Dr. and Mrs. Francis E. Kent among the guests, and in 1940 Dr. Kent signed Richard Dunn’s death certificate.",
+    "src": [
+     "dRichardDunn"
+    ]
+   }
+  ],
+  "verdict": "Tramore is almost certainly right, so it is graded probable. A Waterford parish marriage or baptism would settle it.",
+  "grade": "strong"
+ },
+ {
+  "branch": "kent",
+  "people": [
+   30
+  ],
+  "title": "Ladick, “Ladich” and the Austrian parents",
+  "q": "Why is Albert Ladick’s family so hard to trace?",
+  "steps": [
+   {
+    "text": "The surname is rare and was spelled loosely: the 1910 census index has the family as “Ladich”.",
+    "src": [
+     "cen1910ladick"
+    ]
+   },
+   {
+    "text": "Every census from 1900 to 1930 gives both of Albert’s parents as born in Austria, and in 1930 he said “Austria-Vienna”. At the time “Austria” could mean anywhere in the Austro-Hungarian empire.",
+    "src": [
+     "cen1930ladick"
+    ]
+   },
+   {
+    "text": "No record found so far names his parents, so the line stops with him. His 1944 New York State death certificate, or his Social Security application, would name them.",
+    "src": []
+   }
+  ],
+  "verdict": "Albert himself is certain. His parents are not yet known.",
+  "grade": "ok"
+ }
+],
   stories: [
  {
   "branch": "roche",

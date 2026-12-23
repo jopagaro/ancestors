@@ -344,6 +344,21 @@ footer b{color:#e6dcc8;font-family:var(--serif);font-weight:500;font-size:18px}
 .mpop .t{font:500 17px var(--serif)} .mpop .s{color:#777;font-size:12px;margin:2px 0 6px} .mpop p{margin:0 0 4px;font-size:13px;line-height:1.45}
 .mpop .r{margin-top:8px;display:flex;flex-direction:column;gap:3px}
 .mpop .r button{all:unset;cursor:pointer;font-size:12px;color:#2c4f80;text-decoration:underline;text-underline-offset:2px}
+#howweknow{background:var(--paper2)}
+.pzgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+@media (max-width:900px){.pzgrid{grid-template-columns:1fr}}
+.pzc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 30px 24px;box-shadow:var(--shadow);border-top:5px solid var(--c)}
+.pzc .kicker{color:var(--c)} .pzc h3{font-size:26px;margin:4px 0 8px}
+.pzc .pq{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink2);margin:0 0 14px}
+.pzc ol{margin:0 0 16px;padding-left:20px} .pzc li{margin:0 0 10px;font-size:15px;line-height:1.55;color:var(--ink2)} .pzc li span{display:block;margin-bottom:4px}
+.rchip{all:unset;cursor:pointer;font-size:11.5px;padding:2px 9px;margin:0 5px 3px 0;border-radius:99px;border:1px solid var(--line);color:var(--ink2);display:inline-block}
+.rchip:hover{background:var(--c);color:#fff;border-color:var(--c)}
+.pv{display:flex;gap:12px;align-items:flex-start;background:var(--paper2);border-radius:14px;padding:12px 14px;margin-bottom:12px} .pv p{margin:0;font-size:14.5px}
+.pzc .sppl{display:flex;flex-wrap:wrap;gap:6px}
+.pzc .sppl button{all:unset;cursor:pointer;font-size:12.5px;padding:4px 10px;border-radius:99px;background:var(--paper2);color:var(--ink2)}
+.pzc .sppl button:hover{background:var(--c);color:#fff}
+.badge.doc{background:#1f3b2f;color:#fff}
+#btree .bdoc{font:600 11px var(--sans)}
 </style>
 </head>
 <body>
@@ -351,7 +366,7 @@ footer b{color:#e6dcc8;font-family:var(--serif);font-weight:500;font-size:18px}
 <nav><div class="wrap">
   <a class="brand" href="#top">JohnPaul’s Ancestors</a>
   <div class="links">
-    <a class="l" href="#explore">Fan</a><a class="l" href="#bigtree">Whole tree</a><a class="l" href="#people">Everyone</a><a class="l" href="#highlights">Highlights</a><a class="l" href="#stories">Stories</a><a class="l" href="#timeline">Timeline</a><a class="l" href="#places">Places</a><a class="l" href="#records">Records</a><a class="l" href="#remember">Remember</a><a class="l" href="#next">Next</a>
+    <a class="l" href="#explore">Fan</a><a class="l" href="#bigtree">Whole tree</a><a class="l" href="#people">Everyone</a><a class="l" href="#highlights">Highlights</a><a class="l" href="#stories">Stories</a><a class="l" href="#howweknow">How we know</a><a class="l" href="#timeline">Timeline</a><a class="l" href="#places">Places</a><a class="l" href="#records">Records</a><a class="l" href="#remember">Remember</a><a class="l" href="#next">Next</a>
   </div>
   <div class="search">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -429,8 +444,8 @@ footer b{color:#e6dcc8;font-family:var(--serif);font-weight:500;font-size:18px}
 <section id="highlights">
   <div class="wrap">
     <div class="shead">
-      <div><span class="kicker">Highlights</span><h2>Notable ancestors and heritage lines</h2></div>
-      <p>Officers, officials and pioneers found in the records, and the lineage societies these lines may qualify you for. Titles that appear only in online trees, with no record behind them, are left out.</p>
+      <div><span class="kicker">Highlights</span><h2>History makers, paper trails and heritage lines</h2></div>
+      <p>Two ancestors belong to the wider history of New France. After them come the ancestors with the fullest paper trail, flagged ⚑ across the site, and then the lineage societies these lines may qualify you for.</p>
     </div>
     <div class="hgrid" id="prom"></div>
     <div class="societies" id="socs"></div>
@@ -442,6 +457,13 @@ footer b{color:#e6dcc8;font-family:var(--serif);font-weight:500;font-size:18px}
   <div class="wrap">
     <div class="shead"><div><span class="kicker">Stories</span><h2>Their stories, from the records</h2></div><p>Sixteen stories pieced together only from censuses, registers, newspapers and land books. Click a name to open that person, or a record to see it.</p></div>
     <div class="stories" id="storygrid"></div>
+  </div>
+</section>
+
+<section id="howweknow">
+  <div class="wrap">
+    <div class="shead"><div><span class="kicker">How we know</span><h2>Puzzles the records solved</h2></div><p>Names were written down by clerks who spelled them as they heard them, so the same family can look like strangers from one record to the next. These are worked examples of how the links were made: by matching dates, places and family members, never the spelling alone.</p></div>
+    <div class="pzgrid" id="pz"></div>
   </div>
 </section>
 
@@ -545,11 +567,13 @@ const SOC = {fdr:{t:"Filles du roi",d:"Young women sent to New France at the Kin
   oth:{t:"Other heritage lines",d:"",b:"Heritage"}};
 const MEM = {}; R.memberships.forEach(m=>{ (MEM[m.n] ||= []).push(m); });
 const PROM = {}; R.prominence.forEach(p=>{ if(p.n) (PROM[p.n] ||= []).push(p); });
+const NREC = n => ((P[n]||{}).src||[]).filter(k=>S[k]).length;
+const WELL = n => NREC(n)>=8;
 const DEAD = {}; R.deadEnds.forEach(d=>{ if(d.n) (DEAD[d.n] ||= []).push(d); });
 function badges(n){
   const p=P[n]||{}, out=[], seen=new Set();
   (MEM[n]||[]).forEach(m=>{ const k=socKey(m.society); if(seen.has(k)) return; seen.add(k); const st=String(m.status||""); out.push(`<span class="badge" title="${esc(m.society)}: ${esc(st)}">${esc(SOC[k].b)}${stWord(st)!=="confirmed"?` <span style="font-weight:400;opacity:.8">(${stWord(st)})</span>`:""}</span>`); });
-  if((PROM[n]||[]).some(x=>!/^not prominent/i.test(x.what||""))) out.push(`<span class="badge">★ Notable</span>`);
+  if(WELL(n)) out.push(`<span class="badge doc" title="One of the best-documented people in the tree">⚑ Well documented · ${NREC(n)} records</span>`);
   if(isImm(p)) out.push(`<span class="badge soft">Immigrant</span>`);
   return out.join("");
 }
@@ -722,11 +746,11 @@ function bigTree(){
       edges+=`<path d="M${x1} ${y1} H${xm} V${y2} H${x2}" stroke="${BR[branchOf(c)].hex}" />`; }
     const nm=cleanName(p.name), sub=[p.years,p.place].filter(Boolean).join(" · ");
     const dash = p.grade==="lead"||p.grade==="family";
-    const tag = (PROM[n]||[]).some(x=>!/^not prominent/i.test(x.what||""))?"★ ":"";
+    const tag = "";
     nodes+=`<g class="bn ${n===SEL?"sel":""}" data-n="${n}" transform="translate(${b.x} ${b.y})"><title>${esc(nm)}${p.years?" · "+esc(p.years):""} · ${esc(rel(n))}</title>
       <rect class="box" width="${BT.W}" height="${BT.H}" rx="10" stroke="${col}" ${dash?'stroke-dasharray="5 4"':''}/><rect width="${BT.W}" height="${BT.H}" rx="10" fill="${col}" fill-opacity=".10" pointer-events="none"/>
       <rect width="6" height="${BT.H}" rx="3" fill="${col}" opacity="${OPAC[p.grade]??.5}"/>
-      <text x="16" y="22" class="btn1">${tag}${esc(nm.length>27?nm.slice(0,26)+"…":nm)}</text>
+      ${WELL(n)?`<text x="${BT.W-10}" y="18" text-anchor="end" class="bdoc" fill="${col}">⚑ ${NREC(n)}</text>`:""}<text x="16" y="22" class="btn1">${tag}${esc(nm.length>27?nm.slice(0,26)+"…":nm)}</text>
       <text x="16" y="40" class="btn2">${esc(sub.length>40?sub.slice(0,39)+"…":sub)}</text>
       ${(p.siblings||[]).map((s,i)=>`<text x="16" y="${BT.H+18+i*BT.SL}" class="bsib">${i===0?"siblings: ":"           "}${esc(s.name)}${s.years?" ("+esc(s.years)+")":""}</text>`).join("")}
     </g>`;
@@ -777,7 +801,7 @@ function panel(n){
     ${withImg.length?`<div class="thumbs">${withImg.map(k=>`<button data-src="${k}" title="${esc(S[k].title)}"><img loading="lazy" src="img/thumbs/${esc(S[k].img)}" alt="${esc(S[k].title)}" onload="if(this.naturalWidth/this.naturalHeight>2.1)this.classList.add('wide')"><span>${esc(S[k].year)} · ${esc(S[k].kind)}</span></button>`).join("")}</div>`:""}
     <p class="story">${esc(p.story||"")}</p>
     ${(F.stories||[]).some(s=>(s.people||[]).includes(n))?`<h4>Their story</h4>${(F.stories||[]).map((s,i)=>(s.people||[]).includes(n)?`<button class="stl" data-story="${i}"><b>${esc(s.title)}</b><span>${esc(s.kicker)}</span></button>`:"").join("")}`:""}
-    ${prom.length?`<h4>Why they stand out</h4>${prom.map(x=>`<div class="ditem"><span class="dd">★</span><span>${esc(HL[n]||x.what)}</span></div>`).join("")}`:""}
+    ${HL[n]?`<h4>What the records say they did</h4><div class="ditem"><span class="dd"></span><span>${esc(HL[n])}</span></div>`:""}
     ${R.details[n]?`<h4>Details from the records</h4>${detailsHTML(R.details[n])}`:""}
     ${p.siblings&&p.siblings.length?`<h4>Brothers and sisters</h4>${p.siblings.map(s=>`<div class="sib"><b>${esc(s.name)}</b>${s.years?` · ${esc(s.years)}`:""}${s.note?`<br><span>${esc(s.note)}</span>`:""}</div>`).join("")}`:""}
     <h4>Family</h4>
@@ -832,7 +856,7 @@ function directory(){
   const vis = ROWS.filter(({n,p})=> (DL==="all"||branchOf(n)===DL) && (DG==="all"||p.grade===DG) && (!q || (p.name+" "+(p.full||"")+" "+(p.place||"")).toLowerCase().includes(q)));
   $("#dcount").textContent = `${vis.length} of ${ROWS.length} shown`;
   $("#dir").innerHTML = `<div class="row head"><span>Gen</span><span>Name</span><span>Years</span><span>Place</span><span>Line</span><span>Proof</span></div>` + vis.map(({n,p})=>{
-    const tag = (PROM[n]||[]).some(x=>!/^not prominent/i.test(x.what||""))?"★ notable": (MEM[n]? SOC[socKey(MEM[n][0].society)].b : (isImm(p)?"immigrant":""));
+    const tag = WELL(n)?`⚑ well documented (${NREC(n)} records)`: (MEM[n]? SOC[socKey(MEM[n][0].society)].b : (isImm(p)?"immigrant":""));
     return `<div class="row" data-n="${n}"><span class="gtag">${gen(n)+1}</span><span class="nm">${esc(cleanName(p.name))}${tag?`<small>${esc(tag)}</small>`:""}</span><span style="font-size:13px;color:var(--ink2)">${esc(p.years||"")}</span><span class="pl">${esc(p.place||"")}</span><span class="ln"><i style="background:${BR[branchOf(n)].hex}"></i>${BR[branchOf(n)].name}</span><span><span class="pill grade ${p.grade}">${GRADE[p.grade]}</span></span></div>`; }).join("");
   $$("#dir .row[data-n]").forEach(r=>r.addEventListener("click",()=>goTo(+r.dataset.n)));
 }
@@ -865,10 +889,10 @@ const notProm = x => /^not prominent/i.test(x.what||"");
 const lvl = l => { l=String(l||"").toLowerCase(); return l.startsWith("certain")?"Confirmed":l.startsWith("probable")?"Probable":l.startsWith("documented")?"Documented":l.startsWith("possible")?"Possible":""; };
 function highlights(){
   const order=[3178,6278]; const seen=new Set();
-  const prom = R.prominence.filter(x=>x.n && P[x.n] && !notProm(x)).sort((a,b)=>((order.indexOf(a.n)+1||99)-(order.indexOf(b.n)+1||99)) || gen(a.n)-gen(b.n)).filter(x=>!seen.has(x.n)&&seen.add(x.n));
+  const prom = [...order.filter(n=>P[n]).map(n=>({n, what:HL[n], level:"certain", kind:"In the history books"})), ...Object.keys(P).map(Number).filter(n=>WELL(n)&&!order.includes(n)&&!dupOf(P[n])).sort((a,b)=>NREC(b)-NREC(a)).map(n=>({n, what:HL[n]||(P[n].story||"").split(/(?<=\.)\s/)[0], kind:`⚑ ${NREC(n)} records`}))];
   $("#prom").innerHTML = prom.map((x,i)=>`<div class="hcard reveal ${i===0?"feature":""}" data-n="${x.n}">
-      <div class="ttl">${esc(rel(x.n))} · ${esc(BR[branchOf(x.n)].name)} line</div>
-      <h3>${esc(cleanName(P[x.n].name))}</h3><p>${esc(HL[x.n]||x.what)}</p><div class="lv">${esc(P[x.n].years||"")}${lvl(x.level)?` · ${lvl(x.level)}`:""}</div></div>`).join("");
+      <div class="ttl">${esc(x.kind)} · ${esc(rel(x.n))}</div>
+      <h3>${esc(cleanName(P[x.n].name))}</h3><p>${esc(HL[x.n]||x.what)}</p><div class="lv">${esc(P[x.n].years||"")} · ${esc(BR[branchOf(x.n)].name)} line</div></div>`).join("");
   $$("#prom .hcard").forEach(c=>c.addEventListener("click",()=>goTo(+c.dataset.n)));
   const groups={}; R.memberships.forEach(m=>{ if(!P[m.n]||dupOf(P[m.n])) return; const k=socKey(m.society); (groups[k] ||= new Map()).set(m.n,m); });
   $("#socs").innerHTML = ["fdr","car","pio","uv","oth"].filter(k=>groups[k]).map(k=>{ const ms=[...groups[k].values()].sort((a,b)=>gen(a.n)-gen(b.n));
@@ -894,6 +918,18 @@ function stories(){
   $$("#storygrid [data-src]").forEach(x=>x.addEventListener("click",()=>openSrc(x.dataset.src)));
   $$("#storygrid [data-go]").forEach(x=>x.addEventListener("click",()=>select(+x.dataset.go,{open:true})));
   (F.stories||[]).forEach((s,i)=>$$("#storygrid .story-card")[i].id="story"+i);
+}
+
+/* how we know */
+function puzzles(){
+  $("#pz").innerHTML = (F.puzzles||[]).map(z=>`<article class="pzc reveal" style="--c:${BR[z.branch].hex}">
+    <span class="kicker">${esc(BR[z.branch].name)} line</span><h3>${esc(z.title)}</h3><p class="pq">${esc(z.q)}</p>
+    <ol>${z.steps.map(st=>`<li><span>${esc(st.text)}</span>${st.src.filter(k=>S[k]).map(k=>`<button class="rchip" data-src="${k}">${esc(S[k].year)} · ${esc(S[k].kind)}</button>`).join("")}</li>`).join("")}</ol>
+    <div class="pv"><span class="pill grade ${z.grade}">${GRADE[z.grade]}</span><p>${esc(z.verdict)}</p></div>
+    <div class="sppl">${z.people.filter(n=>P[n]).map(n=>`<button data-go="${n}">${esc(cleanName(P[n].name))}</button>`).join("")}</div>
+  </article>`).join("");
+  $$("#pz [data-src]").forEach(x=>x.addEventListener("click",()=>openSrc(x.dataset.src)));
+  $$("#pz [data-go]").forEach(x=>x.addEventListener("click",()=>select(+x.dataset.go,{open:true})));
 }
 
 /* timeline */
@@ -1019,7 +1055,7 @@ function nextSteps(){
 }
 
 /* boot */
-highlights(); directory(); stories(); timeline(); gallery(); remember(); nextSteps();
+highlights(); directory(); stories(); puzzles(); timeline(); gallery(); remember(); nextSteps();
 fan(true); bigTree(); TZ.fit();
 { const h = location.hash.match(/^#p(\d+)$/); if(h && P[+h[1]]) select(+h[1],{open:true}); else select(1); }
 map();
