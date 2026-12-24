@@ -48,6 +48,7 @@ const WELL = n => NREC(n)>=8;
 const MEM={}; R.memberships.forEach(m=>{ (MEM[m.n] ||= []).push(m); });
 const PROM={}; R.prominence.forEach(p=>{ if(p.n) (PROM[p.n] ||= []).push(p); });
 const DEAD={}; R.deadEnds.forEach(d=>{ if(d.n) (DEAD[d.n] ||= []).push(d); });
+const LEADS={}; (R.leads||[]).forEach(l=>{ if(l.n) (LEADS[l.n] ||= []).push(l); });
 const stWord = s => { s=String(s||"").toLowerCase(); return s.startsWith("certain")?"confirmed":s.startsWith("possible")?"possible":"probable"; };
 function socKey(s){ s=(s||"").toLowerCase(); if(s.includes("fille")) return "fdr"; if(s.includes("carignan")) return "car"; if(s.includes("union")||s.includes("suvcw")||s.includes("duvcw")) return "uv"; if(s.includes("pioneer")||s.includes("1663")||s.includes("first famil")) return "pio"; return "oth"; }
 const SOC = {fdr:{t:"Filles du roi",d:"Young women sent to New France at the King’s expense in 1663–73 to marry settlers. Descendants can join the Société des Filles du roi et soldats du Carignan.",b:"Fille du roi"},
@@ -477,6 +478,7 @@ function openPerson(n, push=true){
       <div class="note"><b>${GRADE[p.grade]||esc(p.grade)}</b>${esc(GRADE_NOTE[p.grade]||"")}</div>
       ${dupOf(p)?`<div class="note"><b>In the tree more than once</b>JohnPaul descends from this person through more than one line.</div>`:""}
       ${dead.map(d=>`<div class="note"><b>Where this line stops</b><p>${esc(d.why)}</p>${d.next?`<p><i>What would continue it:</i> ${esc(d.next)}</p>`:""}</div>`).join("")}
+      ${(LEADS[n]||[]).length?`<div class="sh"><h3>Leads to follow</h3><small>${LEADS[n].length}</small></div><div class="events">${LEADS[n].map(l=>`<div class="evt"><div class="t">${esc(l.lead)}</div>${l.where?`<div class="d">${esc(l.where)}</div>`:""}</div>`).join("")}</div>`:""}
       ${leads.length?`<div class="sh"><h3>Leads for the next generation</h3></div><div class="events">${leads.map(d=>`<div class="evt"><div class="d">${esc(d.date||"")}</div><div class="t">${esc(d.text)}${d.url&&/^http/.test(d.url)?` <a href="${esc(d.url)}" target="_blank" rel="noopener">source ↗</a>`:""}</div></div>`).join("")}</div>`:""}
     </div>`;
   $("#sidebody").dataset.ctx="person"; $("#sidebody").dataset.list=srcs.join(",");
